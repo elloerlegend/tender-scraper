@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+pandas
+fastapi~=0.116.1
+uvicorn
+
+selenium~=4.34.2

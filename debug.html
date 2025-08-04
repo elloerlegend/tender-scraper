@@ -1,0 +1,2810 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <link href="/builds/css/min/projects/b2b/gates/center/base.css?v=63b1303908219d86be67d20596b693c4" rel="stylesheet" type="text/css"/>
+  <link href="/builds/css/min/projects/b2b/gates/center/components.css?v=d2d10f5d3d9630c22ccf86ed831ae2d9" rel="stylesheet" type="text/css"/>
+  <link href="/builds/css/min/jquery.plugins.css?v=d5b2dece85688585fe48f74b8a8a813e" rel="stylesheet" type="text/css"/>
+  <link href="/builds/css/min/projects/b2b/cosmetics/pages/market_page.css?v=0236ae94322f8d58409d4ed207aebb03" rel="stylesheet" type="text/css"/>
+  <link href="/builds/css/min/projects/b2b/cosmetics/favorite_widget.css?v=b6ad60fc1c6351b9d8cfb056e679e059" rel="stylesheet" type="text/css"/>
+  <link href="/builds/css/min/projects/b2b/cosmetics/top_favorite_widget.css?v=ded871b525692cecb2392f363c41c3cb" rel="stylesheet" type="text/css"/>
+  <link href="/builds/css/min/projects/b2b/cosmetics/operators_firm_tooltip_widget.css?v=32de3582e01d8d2abce79a247224ee96" rel="stylesheet" type="text/css"/>
+  <script type="text/javascript">
+   window.GlobalJsConfig={"main_page":false,"firm_id":null,"count_published_products":null,"count_supplier_offers":null,"count_customer_offers":null,"wgt_herald_cookie_name":"wgt_herald","wgt_hellobar_cookie_name":"wgt_hellobar","lang":"rus","user_id":null,"sentry_key_for_raven":"https:\/\/7d2f4370013345e6a1b9ffe103a38975@front-errors.b2b-center.ru\/12","environment":"www","release_number":"20250801180535","gate_name":"center","global_js_config_property":{},"refuse_answers_values":{},"market":{}};
+  </script>
+  <script charset="utf-8" src="/js/lib/jquery/jquery-3.7.1/jquery-3.7.1.min.js?v=ee96cdf75e76b42221e45c5d16385123" type="text/javascript">
+  </script>
+  <script charset="utf-8" type="text/javascript">
+   window.jQuery||(function(){let script = document.createElement('script');script.src = "/js/lib/jquery/jquery-3.7.1/jquery-3.7.1.min.js?fv=" + Math.random();document.getElementsByTagName('head')[0].appendChild(script);})();
+  </script>
+  <script charset="utf-8" src="/js/lib/jquery/migrate/jquery-migrate-3.4.0.min.js?v=ee96cdf75e76b42221e45c5d16385123" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/js/lib/raven/raven.min.js?v=5b11393443c2effd1a22f1027c2f40bf" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/components/Framework/Base/Raven.es6.js?v=b1366c71debcae7eac70bdbaa5d253b5" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/popups.js?v=d3fc3a89de492e04fd1901d719c79f7f" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/js/lib/plugins/EventEmitter.js?v=81d701b6576fdb0b7c88b632af99f3fe" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/common_modules/util.js?v=52abf6cd18151d22bf67f76300a8ca6f" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/GlobalJsConfig.es6.js?v=fe332db0d672aff4e8139ca472a8f545" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/plugins/logger.js?v=915b91e2c00c89c567720ded41fbf47f" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/js/lib/polyfills/svg4everybody/v2.1.9/svg4everybody.js?v=9f0746432f3256d98e83da4d76c616c9" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/js/lib/polyfills/mutation_observer.min.js?v=9f0746432f3256d98e83da4d76c616c9" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/js/lib/polyfills/promise.js?v=9f0746432f3256d98e83da4d76c616c9" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/js/lib/polyfills/fetch.js?v=9f0746432f3256d98e83da4d76c616c9" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/js/lib/polyfills/custom_event.js?v=9f0746432f3256d98e83da4d76c616c9" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/public/cache/hints/8dd53070dd690c100faac1c063413632.hint.json?v=7cb509b2c8bf8a0f896e4a3a62392231" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/public/cache/hints/03330989f5e2320eb2372ad8f372c56e.hint.json?v=4a66a7ae9e3f1cf8d6d23f6f55234dd5" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/public/cache/hints/af2b4745bf712968088d8d18d1b5dbf6.hint.json?v=f67e3a16eef3a3369b4b7f2fd40d104e" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/public/cache/hints/4b45237f8d4cdff5fb6e9b1270c46a65.hint.json?v=ff58404a000b3c8f4fb33380a110a1ab" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/public/cache/hints/0f8276c35570d7ef607a3d11ecbb92c9.hint.json?v=ff58404a000b3c8f4fb33380a110a1ab" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/public/cache/hints/c60465a70d7a3a953c60bad65ff602aa.hint.json?v=4acedc0d040801e740f89a082d2d2daa" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/public/cache/hints/74d0fb0bd37c11412b14397dde3d9b2c.hint.json?v=ff58404a000b3c8f4fb33380a110a1ab" type="text/javascript">
+  </script>
+  <title>
+   Закупки товаров и услуг на сайте электронной торговой площадки  B2B-Center
+  </title>
+  <link href="/favicon.ico" rel="shortcut icon" type="image/x-icon"/>
+  <link href="https://m.b2b-center.ru/market/" media="only screen and (max-width: 640px)" rel="alternate"/>
+  <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+  <meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+  <meta content="width=1240" name="viewport"/>
+  <meta content="https://www.b2b-center.ru/images/v2014/b2b-center-logo-im.jpg" property="og:image"/>
+  <meta content="500" property="og:image:width"/>
+  <meta content="500" property="og:image:height"/>
+  <meta content="Поиск тендеров, закупок и торгов по классификатору ОКПД2. Найдите для своей компании подходящую закупку с помощью удобной системы поиска на торговой площадке B2B-Center." name="description"/>
+  <meta content="электронная торговая площадка, электронные торги, продажа, закупка, товары, услуги, электронная подпись, B2B, тендеры, аукционы, запросы цен, квалификационные отборы, объявления о продаже" name="keywords"/>
+  <link href="https://www.b2b-center.ru/market/" rel="canonical">
+   <meta content="88a54fe3e4c4c15a" name="yandex-verification"/>
+   <meta content="BAA18E9742E53208C3DC0AFC7A1A471D" name="msvalidate.01"/>
+   <meta content="1c6f286249e128f030d271d4da17120b" name="wmail-verification"/>
+   <meta content="wA6UbVDzbyQf6DhylF3tMUdhY6yYBDfGkIWr6Au1Skc" name="google-site-verification"/>
+   <meta content="030817a599bcf118" name="mailru-verification"/>
+  </link>
+ </head>
+ <body class="" onload="if( typeof page_onload == 'function' ){page_onload();}">
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+   window.yaParams = {"Member":"na","Company":"na","Reg":"na","Mobile":"main","Guest":"52a96d24-7119-11f0-9a36-0242c0a8c004","RegAuth":"unreg_unauth","BSA":"na","Org_ID":null,"Session_ID":"689083da540dd2.04502943","NR":"new"};
+    window._tracking_session_id = window._tracking_session_id || window.yaParams.Session_ID;
+    window.yaParams.Session_ID = window._tracking_session_id;
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(5297557, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        triggerEvent:true,
+        webvisor:true,
+        params:window.yaParams
+   });
+  </script>
+  <noscript>
+   <div>
+    <img alt="" src="https://mc.yandex.ru/watch/5297557" style="position:absolute; left:-9999px;"/>
+   </div>
+  </noscript>
+  <!-- /Yandex.Metrika counter -->
+  <script type="text/javascript">
+   function makeB2BYM_object(counter_name) {
+        var targets = [];
+        var inited = false;
+
+        return {
+            reachGoal: function(target) {
+                if (!inited) {
+                    return targets.push(target);
+                }
+
+                window[counter_name].reachGoal(target);
+            },
+            init: function() {
+                var target;
+
+                while(target = targets.pop()) {
+                    window[counter_name].reachGoal(target);
+                }
+
+                inited = true;
+            }
+        };
+    }
+    var B2BYM = makeB2BYM_object('yaCounter5297557');
+
+    document.addEventListener('yacounter5297557inited', B2BYM.init);
+    document.addEventListener('DOMContentLoaded', function() {
+        if (typeof TrackingCode !== 'undefined') {
+            TrackingCode.initYandexMetrika(5297557);
+        }
+    });
+  </script>
+  <script src="/public/cache/validation_hints_rus.json?v=e972e00bf7a4bb31be6e619cc3c86794" type="text/javascript">
+  </script>
+  <script data-tpl="validate-message-tpl" type="text/html">
+   <div class="form-validate-msg{{if position}} form-validate-msg--${position}{{/if}}">
+		{{if is_escape_errors}}
+			${message}
+		{{else}}
+			{{html message}}
+		{{/if}}
+	</div>
+  </script>
+  <!-- Google Tag Manager -->
+  <noscript>
+   <iframe height="0" src="//www.googletagmanager.com/ns.html?id=GTM-PP2NTF" style="display:none;visibility:hidden" width="0">
+   </iframe>
+  </noscript>
+  <script>
+   (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
+var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;
+j.charset='utf-8';j.src='//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PP2NTF');
+dataLayer.push({'member':'na','bsa':'na','firm_id':'na','reg_auth':'unreg_unauth','user':'na','guest_id':'52a96d24-7119-11f0-9a36-0242c0a8c004','session':'689083da540dd2.04502943','org_id':'na','nr':'new'});
+  </script>
+  <!-- End Google Tag Manager -->
+  <noscript>
+   <noindex>
+    <div class="unsupported_browser unsupported_browser--danger">
+     <p>
+      Для полноценной работы сайта необходимо разрешить использование JavaScript.
+     </p>
+     <p>
+      Ознакомьтесь с
+      <a href="https://www.enable-javascript.com/ru/" rel="nofollow" target="_blank">
+       инструкцией как включить JavaScript в вашем браузере.
+      </a>
+     </p>
+    </div>
+   </noindex>
+  </noscript>
+  <script data-tpl="browser-notice-tpl" type="text/template">
+   <noindex>
+			<div id="ub" class="unsupported_browser unsupported_browser--warning">
+				<p>{{html header}}</p>
+				{{html content}}
+			</div>
+		</noindex>
+  </script>
+  <div class="center" id="page">
+   <div class="ajax-service" data-config='{"url":"\/service\/provider\/banner\/?banner_type=4&amp;placement_id[]=0&amp;placement_id[]=3","name":"banner_4","auto_replace":true,"loader_type":"empty"}'>
+   </div>
+   <div class="ajax-service" data-config='{"url":"\/service\/provider\/banner\/?banner_type=5&amp;path[]=2903905668&amp;path[]=3423467606&amp;placement_id[]=0&amp;placement_id[]=3","name":"banner_5","auto_replace":true,"loader_type":"empty"}'>
+   </div>
+   <header class="page-header rus" data-u="qgul3oQfmRNL_Qey9GjU2fFef0a4xCzTEWSRNPiRUl8CBSnEoCB4rnnsow94wsWu">
+    <div class="header-main">
+     <div class="inner">
+      <a class="header-logo" href="/" title="B2B-Center">
+       <i class="icoL ico" data-ico="b2bLogo-colored-l">
+        <svg viewbox="0 0 126 90" xmlns="http://www.w3.org/2000/svg">
+         <g fill="none" fill-rule="evenodd" id="Page-1">
+          <g fill-rule="nonzero" id="b2b-logo-black-rgb">
+           <path d="M61.8 86.942c-.819.792-2.562 1.384-4.328 1.384-4.169 0-6.849-2.458-6.844-6.19-.004-3.274 2.196-6.165 6.776-6.165 1.786 0 3.272.548 4.125 1.23l-1.264 2.095c-.753-.367-1.563-.705-2.839-.705-2.218 0-3.826 1.227-3.823 3.548 0 2.095 1.581 3.57 4.121 3.57 1.008 0 2.105-.273 2.997-.861l1.079 2.094zm2.383-10.807h8.222v2.612h-5.43v2.007h4.88v2.614h-4.88v2.093h5.638v2.618h-8.43V76.135zm20.775 11.946l-6.731-7.421v7.421h-2.636l-.003-11.946h2.243l6.733 7.439v-7.439H87.2v11.946h-2.242zm4.234-11.946h11.104v2.612h-4.169v9.332l-2.789-.001v-9.331h-4.146v-2.612zm13.097 0h8.223v2.612h-5.425v2.007h4.875v2.614h-4.875v2.093h5.63v2.618h-8.428V76.135zm11.408 11.946V76.135c.732 0 2.768-.05 4.075-.05 3.986 0 5.246 1.736 5.246 4.026 0 2.234-1.285 3.138-2.155 3.482l3.435 4.488h-3.572l-2.724-3.805h-1.512v3.805h-2.793zm2.792-9.334v2.916h1.466c1.192 0 2.088-.525 2.088-1.527 0-.635-.46-1.432-2.108-1.429-.482 0-.964.014-1.446.04m-75.982-8.644c0 10.915-8.912 19.768-19.909 19.768-10.99 0-19.899-8.853-19.899-19.768 0-10.919 8.909-19.774 19.899-19.774 10.997 0 19.909 8.856 19.909 19.774m85.156-49.627c0 10.919-8.911 19.771-19.904 19.771-10.994 0-19.903-8.852-19.903-19.771S94.764.703 105.759.703c10.993 0 19.904 8.854 19.904 19.773" fill="#FFF" id="Shape">
+           </path>
+           <path d="M15.091 60.068c1.13-.061 3.831-.143 5.859-.143 4.838 0 6.667 2.188 6.667 4.98 0 2.3-1.161 3.772-2.899 4.577v.055c2.005.493 3.566 2.022 3.566 4.698 0 4.146-3.251 6.049-7.538 6.049-1.854 0-4.466-.06-5.655-.141V60.068zm3.569 3.253v5.101h2.405c1.653 0 3.011-.842 3.011-2.685 0-1.639-1.271-2.504-3.187-2.504-.81 0-1.591.026-2.229.088m0 8.176v5.329c.78.094 1.564.142 2.349.144 2.403 0 3.709-1.008 3.709-2.909 0-1.696-1.307-2.565-3.537-2.565H18.66v.001zm81.591-61.054c1.133-.059 3.825-.149 5.854-.149 4.845 0 6.672 2.189 6.672 4.981 0 2.305-1.164 3.778-2.901 4.586v.053c1.999.489 3.562 2.018 3.562 4.694 0 4.153-3.243 6.046-7.536 6.046-1.858 0-4.467-.052-5.652-.14V10.443h.001zm3.569 3.254v5.096h2.402c1.652 0 3.014-.843 3.014-2.679 0-1.644-1.274-2.508-3.188-2.508-.813 0-1.598.03-2.228.091m0 8.174v5.332c.485.055 1.329.139 2.346.139 2.406 0 3.711-1.007 3.711-2.906 0-1.699-1.305-2.565-3.533-2.565h-2.524z" fill="#000" id="Shape">
+           </path>
+           <path d="M63.175 25.515c-10.987 0-19.899 8.855-19.899 19.77 0 10.923 8.912 19.777 19.899 19.777 10.999 0 19.911-8.854 19.911-19.777 0-10.914-8.912-19.77-19.911-19.77" fill="#E31E2D" id="Path">
+           </path>
+           <path d="M69.619 51.451v3.178H57.436v-3.153l7.552-8.865c.748-.889 1.002-1.524 1.002-2.47 0-1.521-.925-2.495-2.517-2.495-1.241 0-2.545.563-2.545 2.681h-3.755c0-3.708 2.745-6.036 6.267-6.036 3.638 0 6.24 2.237 6.24 5.908 0 1.978-.785 3.017-2.198 4.656l-5.747 6.596h7.884z" fill="#FFF" id="Path">
+           </path>
+          </g>
+         </g>
+        </svg>
+       </i>
+      </a>
+      <div class="header-main-content">
+       <div class="header-main-row">
+        <div class="header-main-left">
+         <span class="header-services-link">
+          <span class="afake" data-altis-url="https://www.b2b-altis.ru" data-base-url="https://www.b2b-center.ru" data-ga-title="Все сервисы open click" id="services-trigger">
+           <i class="icoS ico" data-ico="menu-s">
+            <svg viewbox="0 0 21 21" xmlns="http://www.w3.org/2000/svg">
+             <path d="M5 5h2v2H5V5zm4 0h2v2H9V5zm4 0h2v2h-2V5zM5 9h2v2H5V9zm4 0h2v2H9V9zm4 0h2v2h-2V9zm-8 4h2v2H5v-2zm4 0h2v2H9v-2zm4 0h2v2h-2v-2z" fill-rule="evenodd">
+             </path>
+            </svg>
+           </i>
+           Все сервисы
+          </span>
+         </span>
+         <span class="header-title-platform">
+          <a class="txt-ellipsis" href="/">
+           Центр электронных торгов
+          </a>
+         </span>
+        </div>
+        <div class="as-hidden" id="ph-user-panel">
+         <div class="header-main-right">
+          <a data-modal="ajax" href="#auth_ajax_modal" id="auth_ajax_modal_trigger">
+           Войти
+          </a>
+          <div data-config='{"width":940,"type":"ajax","url":"\/auth\/credentials_ajax_login.html"}' id="auth_ajax_modal" style="display:none">
+          </div>
+          <a class="btn btn-s" href="/request/application.html">
+           <span class="btn-txt">
+            Зарегистрироваться
+           </span>
+          </a>
+         </div>
+        </div>
+       </div>
+       <div class="header-main-row">
+        <div data-logout-url="/auth/goodbye.html?bu=%2Fmarket%2F%3FPAGEN_1%3D1" id="ph-user-name-panel">
+        </div>
+        <div class="header-nav">
+         <div class="header-nav-links">
+          <ul class="unstyled" itemscope="" itemtype="http://www.schema.org/SiteNavigationElement">
+           <li itemprop="name">
+            <a data-ga-id="ga_42840454bd884963b1dcdf9118fc1928" href="/market/#btid=4&amp;mst=4&amp;miid=1" itemprop="url">
+             Поиск
+            </a>
+           </li>
+           <li itemprop="name">
+            <a data-ga-id="ga_7fe80c4b2a77b55a6874bd39e55ba5a9" href="/firms/#btid=4&amp;mst=4&amp;miid=2" itemprop="url">
+             Участники
+            </a>
+           </li>
+           <li itemprop="name">
+            <a data-ga-id="ga_0a6ec53b11b21b2f37700eef3b23d77c" href="https://www.b2b-center.ru/app/buyers/#btid=4&amp;mst=4&amp;miid=192" itemprop="url" rel="nofollow">
+             Закупщикам
+            </a>
+           </li>
+           <li itemprop="name">
+            <a data-ga-id="ga_52c6cae09b54d04450c25c49d6c8a953" href="/tariffs/#btid=4&amp;mst=4&amp;miid=3" itemprop="url">
+             Тарифы
+            </a>
+           </li>
+           <li itemprop="name">
+            <a data-ga-id="ga_4d362847b7db7a475c10b9c62395605b" href="/app/signature/#btid=4&amp;mst=4&amp;miid=4" itemprop="url">
+             Электронная подпись
+            </a>
+           </li>
+           <li itemprop="name">
+            <a data-ga-id="ga_ed35e526748f458f8737599554c35c76" href="/training/#btid=4&amp;mst=4&amp;miid=5" itemprop="url">
+             Обучение
+            </a>
+           </li>
+           <li itemprop="name">
+            <a data-ga-id="ga_57e0f100c8c92fca0b6cb1146e779a00" href="/nsi/#btid=4&amp;mst=4&amp;miid=7" itemprop="url">
+             НСИ
+            </a>
+           </li>
+           <li itemprop="name">
+            <a data-ga-id="ga_c2ed814cafd903b924f4991212b02b9a" href="https://www.b2b-center.ru/tailspend/#btid=4&amp;mst=4&amp;miid=185" itemprop="url" rel="nofollow">
+             Каталог
+            </a>
+           </li>
+           <li itemprop="name">
+            <a data-ga-id="ga_e407e84686fda5346052a84a41f1c221" href="https://www.b2b-center.ru/app/altis/#btid=4&amp;mst=4&amp;miid=190" itemprop="url" rel="nofollow">
+             B2B Altis
+            </a>
+           </li>
+          </ul>
+          <div class="dropdown">
+           <div class="dropdown-toggle afake">
+            • • •
+           </div>
+           <div class="dropdown-menu">
+            <ul class="unstyled">
+            </ul>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+    <div id="ph-admin-panel">
+    </div>
+    <div id="ph-services-app">
+     <v-services :altis-url="altisUrl" :base-url="baseUrl" :showed="showed" @change="handleChange" @click-outside="showed = false">
+     </v-services>
+    </div>
+    <div class="header-help slide_down" data-animation="ease" data-overlay="" data-slidedown-fixed-height="" data-slidedown-target="help" data-sync="">
+     <div class="slide_down-content" id="support_widget_block" style="">
+     </div>
+    </div>
+    <div data-displayed="1" data-favorite-title="%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D0%B0%D1%8F+%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D0%BA%D0%B0" data-has-df="" data-has-gf="1" data-is-color-trigger-enabled="" id="ph-header-bottom-panel">
+     <div class="header-panel">
+      <div class="inner">
+       <div class="header-panel-right">
+        <span class="afake help-trigger" data-slidedown-trigger="help">
+         <i class="icoS ico" data-ico="quest-s">
+          <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+           <g fill-rule="evenodd" id="Иконки/20/quest-s">
+            <path d="M10 17.035a7.035 7.035 0 1 0 0-14.07 7.035 7.035 0 0 0 0 14.07zM10 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm-.277-5.748c.004-.566.053-.959.147-1.178.093-.219.34-.508.738-.867.387-.457.662-.809.826-1.055.164-.246.246-.543.246-.89 0-.414-.11-.733-.33-.955-.222-.223-.537-.334-.947-.334a1.44 1.44 0 0 0-.908.29c-.25.193-.375.477-.375.852H8.018L8 8.08c-.011-.629.21-1.133.665-1.512C9.121 6.19 9.7 6 10.403 6c.77 0 1.367.196 1.793.589.426.392.638.94.638 1.643 0 .504-.137.965-.413 1.383-.275.418-.64.846-1.092 1.283-.211.211-.34.4-.384.569-.045.168-.068.43-.068.785H9.723zm1.195 2.402H9.711v-1.218h1.207v1.218z" id="Combined-Shape">
+            </path>
+           </g>
+          </svg>
+         </i>
+         <span class="align-middle">
+          Помощь
+         </span>
+        </span>
+        <span class="afake on_boarding-step-2">
+         <span class="header_bottom_favorite-only_tooltip tip" data-favorite_notify="1">
+          <i class="icoS ico" data-ico="favorites-s">
+           <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+            <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+             <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+             </path>
+            </g>
+           </svg>
+          </i>
+          <span class="header_bottom_favorite-text align-middle">
+           Избранное
+          </span>
+          <span class="header_bottom_favorite-tooltip" data-tip-action="click" data-tip-close_on_body_click="" data-tip-hide_delay="3000" data-tip-position="bottom" data-tip-width="200">
+           <i class="tip-close afake icoS ico" data-ico="cancel-s">
+            <svg viewbox="0 0 21 21" xmlns="http://www.w3.org/2000/svg">
+             <g id="Symbols">
+              <g id="cancel-s">
+               <g id="Group" transform="translate(4 4)">
+                <path d="M11.684.452l.864.864L1.316 12.548l-.864-.864z" id="Rectangle-10">
+                </path>
+                <path d="M12.548 11.684l-.864.864L.452 1.316l.864-.864z" id="Rectangle-10-Copy">
+                </path>
+               </g>
+              </g>
+             </g>
+            </svg>
+           </i>
+           <span class="tip-text">
+            <div class="header_bottom_favorite-content">
+             Чтобы использовать избранные процедуры
+             <a data-modal="ajax" href="#auth_ajax_modal" id="auth_ajax_modal_trigger">
+              Авторизуйтесь в системе
+             </a>
+             <div data-config='{"width":940,"type":"ajax","url":"\/auth\/credentials_ajax_login.html"}' id="auth_ajax_modal" style="display:none">
+             </div>
+             или
+             <a href="/request/application.html">
+              Зарегистрируйтесь
+             </a>
+            </div>
+           </span>
+          </span>
+         </span>
+         <span class="tip" data-favorite_notify="">
+          <i class="icoS ico" data-ico="favorites-s">
+           <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+            <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+             <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+             </path>
+            </g>
+           </svg>
+          </i>
+          <span class="header_bottom_favorite-text align-middle">
+           Избранное
+          </span>
+          <span class="header_bottom_favorite-tooltip" data-tip-action="click" data-tip-close_on_body_click="" data-tip-hide_delay="3000" data-tip-position="bottom" data-tip-width="200">
+           <i class="tip-close afake icoS ico" data-ico="cancel-s">
+            <svg viewbox="0 0 21 21" xmlns="http://www.w3.org/2000/svg">
+             <g id="Symbols">
+              <g id="cancel-s">
+               <g id="Group" transform="translate(4 4)">
+                <path d="M11.684.452l.864.864L1.316 12.548l-.864-.864z" id="Rectangle-10">
+                </path>
+                <path d="M12.548 11.684l-.864.864L.452 1.316l.864-.864z" id="Rectangle-10-Copy">
+                </path>
+               </g>
+              </g>
+             </g>
+            </svg>
+           </i>
+           <span class="tip-text">
+            <div class="header_bottom_favorite-content">
+             Чтобы использовать избранные процедуры
+             <a data-modal="ajax" href="#auth_ajax_modal" id="auth_ajax_modal_trigger">
+              Авторизуйтесь в системе
+             </a>
+             <div data-config='{"width":940,"type":"ajax","url":"\/auth\/credentials_ajax_login.html"}' id="auth_ajax_modal" style="display:none">
+             </div>
+             или
+             <a href="/request/application.html">
+              Зарегистрируйтесь
+             </a>
+            </div>
+           </span>
+          </span>
+         </span>
+        </span>
+        <div class="header-search">
+         <div class="header-search-trigger afake" title="Поиск">
+          <i class="icoS ico" data-ico="search-s">
+           <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+            <g fill-rule="evenodd" id="Иконки/20/search-s">
+             <path d="M8.45 13.979a5.529 5.529 0 1 0 0-11.058 5.529 5.529 0 0 0 0 11.058zm4.875-1.305L18 17.348l-.652.652-4.674-4.675a6.45 6.45 0 1 1 .652-.652z" id="Combined-Shape">
+             </path>
+            </g>
+           </svg>
+          </i>
+         </div>
+         <div class="header-search-ctrl hidden">
+          <form action="/market/" method="get">
+           <div class="searchBar">
+            <div class="searchBar-field">
+             <div class="form-grp">
+              <label class="label-ctrl-hid" for="header-search-input">
+               Поиск
+              </label>
+              <div class="form-field">
+               <input class="form-ctrl" id="header-search-input" name="f_keyword" placeholder="Поиск по закупкам и продажам"/>
+              </div>
+             </div>
+            </div>
+            <div class="searchBar-ctrl">
+             <button class="btn btn-default">
+              <i class="icoS ico" data-ico="search-s">
+               <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                <g fill-rule="evenodd" id="Иконки/20/search-s">
+                 <path d="M8.45 13.979a5.529 5.529 0 1 0 0-11.058 5.529 5.529 0 0 0 0 11.058zm4.875-1.305L18 17.348l-.652.652-4.674-4.675a6.45 6.45 0 1 1 .652-.652z" id="Combined-Shape">
+                 </path>
+                </g>
+               </svg>
+              </i>
+             </button>
+            </div>
+           </div>
+           <input class="form-ctrl" data-error-message-position="right" id="control_689083da57382" name="searching" type="hidden" value="1"/>
+          </form>
+         </div>
+        </div>
+        <span class="afake" onclick="window.print()" title="Распечатать">
+         <i class="icoS ico" data-ico="printer-s">
+          <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+           <g fill-rule="evenodd" id="Иконки/20/printer-s">
+            <path d="M5 17v-5H3v-1h14v1h-2v6H5v-1zm1 0h8v-5H6v5zm9-13h2v1h-2v2h-1V4h1zM5 5H3V4h2V3h1v4H5V5zM2 5h1v6H2V5zm11-2h1v1h-1V3zm4 2h1v6h-1V5zM6 7h8v1H6V7zm1 6h6v1H7v-1zm0 2h6v1H7v-1zM6 2h7v1H6V2z" id="Combined-Shape">
+            </path>
+           </g>
+          </svg>
+         </i>
+        </span>
+        <div class="header-lang" title="Язык торговой площадки">
+         <div class="dropdown">
+          <div class="dropdown-toggle">
+           <i class="icoS ico" data-ico="flag-ru-colored-s">
+            <svg viewbox="0 0 21 21" xmlns="http://www.w3.org/2000/svg">
+             <path d="M1 4h19v5H1V4z" fill="#D7D7D7">
+             </path>
+             <path d="M2 5h17v5H2V5z" fill="#FFF">
+             </path>
+             <path d="M1 13h19v4H1z" fill="#FF5A5A">
+             </path>
+             <path d="M1 9h19v4H1z" fill="#4990E2">
+             </path>
+            </svg>
+           </i>
+          </div>
+          <div class="dropdown-menu">
+           <ul class="unstyled">
+            <li>
+             <a href="/market/?PAGEN_1=1&amp;lang=eng" rel="nofollow">
+              <i class="icoS ico" data-ico="flag-gb-colored-s">
+               <svg viewbox="0 0 21 21" xmlns="http://www.w3.org/2000/svg">
+                <g fill-rule="evenodd">
+                 <path d="M1 4h19v13H1V4zm2 2h15v9H3V6z" fill="#3474BF">
+                 </path>
+                 <path d="M17.867 5H19v11s-.505-.182-1.133 0H2V5h15.867z" fill="#3474BF">
+                 </path>
+                 <path d="M2 5v1.25L9.467 10 10 9.375l-.533-.625.533-.269L3.067 5H2zm8 3.481l.6.269-.6.625.6.625L19 6.25V5h-1.2l-2.519 1.124L10 8.481zM9.467 11L2 14.75V16h1.067L10 12.519l-.533-.269.533-.625L9.467 11zm.533.625l.6.625-.6.269L17.8 16H19v-1.25L10.6 11l-.6.625z" fill="#FFF">
+                 </path>
+                 <path d="M8.983 8.828l-6.925.074-.071 3.165 6.945.002.013 3.937 3.093.006.004-3.9 6.892-.08.028-3.174-7.02.096.027-3.898-2.918-.022-.07-.012.002 3.806z" fill="#FFF">
+                 </path>
+                 <path d="M10 10H2v1h8v5h1v-5h8v-1h-8V5h-1v5z" fill="#EC3535">
+                 </path>
+                </g>
+               </svg>
+              </i>
+             </a>
+            </li>
+           </ul>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div id="ph-breadcrumbs">
+       </div>
+      </div>
+     </div>
+    </div>
+   </header>
+   <main class="page-main">
+    <section id="content">
+     <div class="inner">
+      <div class="ajax-service" data-config='{"url":"\/service\/provider\/banner\/?banner_type=2&amp;placement_id[]=0&amp;placement_id[]=3","name":"banner_2","auto_replace":true,"loader_type":"empty"}'>
+      </div>
+     </div>
+     <div class="ajax-service" data-config='{"url":"\/service\/provider\/user_notification\/?url=SSu8CdhmWPPeaGYETz_CPL3YaqZ3rGBDl_LUTY67b4l1KO2NiyjHG9Xq87Npu5mI","name":"user_notification","auto_replace":false,"loader_type":"empty"}' data-type="user_notification">
+     </div>
+     <div class="wrapper">
+      <div class="inner">
+       <div class="ajax-service" data-config='{"url":"\/service\/provider\/user_warning\/?show_warnings[]=ocsp&amp;show_warnings[]=payment&amp;show_warnings[]=signature","name":"user_warning","auto_replace":true,"loader_type":"empty"}'>
+       </div>
+       <div class="row">
+        <div class="col8 mb2">
+         <h1 class="h3">
+          Поиск
+         </h1>
+        </div>
+       </div>
+      </div>
+      <!-- .inner -->
+     </div>
+     <div class="inner">
+      <!--noindex-->
+      <div class="nav-pills">
+       <ul class="unstyled">
+        <li class="active">
+         <span>
+          Поиск
+         </span>
+        </li>
+        <li>
+         <a href="/market/classifier/" rel="nofollow">
+          Поиск по классификаторам
+         </a>
+        </li>
+       </ul>
+      </div>
+      <!--/noindex-->
+      <div>
+       <section class="left-col">
+        <div class="promote-registration-banner">
+         <div class="promote-registration-banner-icon">
+          <i class="ico sico" data-ico="konsalting2">
+           <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+            <g clip-path="url(#clip0_144_556)">
+             <path d="M22.961 19.514H6.504a.686.686 0 1 1 0-1.371h16.457c.377 0 .686.308.686.686a.688.688 0 0 1-.686.685zm0-3.428H6.504a.686.686 0 1 1 0-1.372h16.457c.377 0 .686.309.686.686a.688.688 0 0 1-.686.686zm0-6.857H6.504a.686.686 0 1 1 0-1.372h16.457c.377 0 .686.309.686.686a.688.688 0 0 1-.686.686zm0 3.428H6.504a.686.686 0 1 1 0-1.371h16.457c.377 0 .686.308.686.685a.688.688 0 0 1-.686.686zm-5.486 10.286H6.504a.686.686 0 1 1 0-1.372h10.971c.378 0 .686.309.686.686a.688.688 0 0 1-.686.686z" id="mono">
+             </path>
+             <path clip-rule="evenodd" d="M22.961 19.514H6.504a.686.686 0 1 1 0-1.372h16.457c.377 0 .686.309.686.686a.688.688 0 0 1-.686.686zm0-3.428H6.504a.686.686 0 1 1 0-1.372h16.457c.377 0 .686.309.686.685a.688.688 0 0 1-.686.687zm0-6.857H6.504a.686.686 0 0 1 0-1.372h16.457c.377 0 .686.309.686.686a.688.688 0 0 1-.686.686zm0 3.428H6.504a.686.686 0 1 1 0-1.371h16.457c.377 0 .686.308.686.684a.688.688 0 0 1-.686.686zm-5.486 10.285H6.504a.686.686 0 1 1 0-1.372h10.971c.378 0 .686.31.686.686a.688.688 0 0 1-.686.686zm12.45-21.256H2.304c-.891 0-1.618.727-1.618 1.618v22.82c0 .892.727 1.619 1.618 1.619h10.594a9.764 9.764 0 0 0 3.216 4c2.431 1.753 4.955 1.838 5.829 1.828-.11-.048-2.133-.966-2.4-3.085-.178-1.424.548-2.483.737-2.744h8.674c-.247-.774-.504-1.66-.84-2.4-.572-1.258-1.114-3.284-1.028-5.142.085-1.858 1.858-3.23 2.743-3.771.284-.172.946-.271 1.714-.323V3.303c0-.891-.727-1.618-1.618-1.618z" fill="#E72113" fill-rule="evenodd" id="red">
+             </path>
+             <path clip-rule="evenodd" d="M39.564 33.629c2.247 0 7.746 3.088 8.194 9.078a.687.687 0 0 1-.249.581 19.078 19.078 0 0 1-4.538 2.76.68.68 0 0 1-.258.11 19.197 19.197 0 0 1-7.35 1.47 19.21 19.21 0 0 1-7.398-1.488.677.677 0 0 1-.177-.077 19.077 19.077 0 0 1-4.577-2.775.686.686 0 0 1-.248-.581c.338-4.531 3.67-8.26 8.1-9.066a.686.686 0 0 1 .801.777 2.932 2.932 0 0 0-.032.434c0 2.437 2.948 4.283 3.512 4.289.292-.004 1.467-.59 2.42-1.709.585-.688 1.245-1.77 1.06-3.016a.687.687 0 0 1 .54-.772l.115-.014.085-.001zm.657 1.476c-.079 1.37-.795 2.5-1.445 3.253-1.042 1.208-2.549 2.154-3.432 2.154-1.328 0-4.638-2.335-4.87-5.328-3.753 1.064-5.76 4.362-6.11 7.271.828.65 1.71 1.223 2.633 1.713l.464.239V41.39a.686.686 0 0 1 1.364-.101l.008.101v3.624c2.08.82 4.295 1.24 6.53 1.242 2.086 0 4.147-.37 6.084-1.075l.445-.168V41.39a.686.686 0 0 1 1.364-.101l.008.101v3.014a17.704 17.704 0 0 0 3.093-1.95c-.517-4.501-4.266-6.845-6.136-7.35v.001zM29.925 1a2.305 2.305 0 0 1 2.304 2.304v11.695a7.664 7.664 0 0 1 4.378-1.351c1.19 0 2.935.26 4.495 1.488 1.649 1.303 2.218 2.997 2.403 3.552a8.28 8.28 0 0 1 .412 2.366c.075 1.625-.258 3.315-.96 4.896-.014.027-.031.048-.048.072 0 .027 0 .055-.004.079l-.004.026c.021.99.197 1.962.526 2.88.298.84.722 1.638 1.26 2.374a.685.685 0 0 1-.227 1.008c-.977.529-2.488 1.123-4.342 1.123-.212 0-.423-.008-.634-.023a8.743 8.743 0 0 1-1.105-.162 6.087 6.087 0 0 1-2.938.772c-1.03 0-2.018-.277-2.925-.772a8.229 8.229 0 0 1-1.74.184 9.189 9.189 0 0 1-4.352-1.121.686.686 0 0 1-.229-1.01 9.275 9.275 0 0 0 1.26-2.372c.069-.19.129-.384.183-.58h-6.984c-.244.419-.539 1.122-.432 1.972.223 1.749 1.978 2.534 1.995 2.544a.686.686 0 0 1-.267 1.313h-.12c-1.269 0-3.751-.254-6.117-1.958a10.402 10.402 0 0 1-3.254-3.87H2.304A2.307 2.307 0 0 1 0 26.125V3.304A2.307 2.307 0 0 1 2.304 1h27.621zm2.478 19.55c-.058.055-.116.11-.174.168-.244.23-.474.476-.686.733l-.686.93a9.875 9.875 0 0 0-1.457 3.884c.048.271.11.535.178.792.059.237.127.463.206.686.075.233.161.463.254.682 1.093 2.596 3.137 4.303 5.403 4.303 2.863 0 5.366-2.722 6.048-6.51a15.502 15.502 0 0 1-2.205-.624.678.678 0 0 1-.336.092h-1.579a.686.686 0 0 1-.685-.686c0-.203.09-.383.229-.508a14.931 14.931 0 0 1-1.06-.661 15.211 15.211 0 0 1-3.45-3.281zM29.925 2.37H2.304a.934.934 0 0 0-.933.933v22.82c0 .515.419.933.933.933h10.594c.271 0 .518.161.628.412a9.054 9.054 0 0 0 2.99 3.716 8.943 8.943 0 0 0 3.205 1.454 4.223 4.223 0 0 1-.857-2.068c-.199-1.577.538-2.787.864-3.233a.683.683 0 0 1 .552-.28h7.63c.026-.22.045-.441.057-.663-.754-1.243-2.026-3.939-1.118-6.87.237-.765.789-2.555 2.534-3.477.456-.243.95-.405 1.474-.48V3.304a.934.934 0 0 0-.932-.933V2.37zm-1.073 26.76c-.035.113-.065.227-.104.338a10.6 10.6 0 0 1-.987 2.043 7.68 7.68 0 0 0 3.145.625c-.83-.803-1.53-1.825-2.054-3.006zm13.18.003c-.524 1.179-1.225 2.199-2.053 3.002a7.648 7.648 0 0 0 3.144-.623 10.594 10.594 0 0 1-.988-2.046c-.04-.11-.068-.222-.104-.333h.001zm-4.263.503a.686.686 0 0 1-.132.96c-.687.521-1.446.797-2.196.797-.75 0-1.508-.276-2.196-.797a.686.686 0 0 1 .83-1.092c.905.687 1.828.687 2.734 0a.685.685 0 0 1 .96.132zm-3.782-5.323a.686.686 0 0 1 .101 1.364l-.101.008h-1.58a.685.685 0 0 1-.1-1.364l.1-.008h1.58zm2.62-9.295c-.36 0-.724.031-1.056.083-1.526.25-2.626 1.011-3.281 1.608-.014.01-.028.024-.041.03a.667.667 0 0 1-.453.148c-.051-.003-.11-.003-.171-.003h-.062a3.389 3.389 0 0 0-1.519.373c-1.241.659-1.65 1.968-1.865 2.675-.5 1.614-.158 3.198.295 4.357.353-1.104.87-2.146 1.536-3.075.453-.634.973-1.217 1.553-1.738.022-.021.046-.039.069-.06a5.13 5.13 0 0 1-.37-1.316.686.686 0 0 1 1.357-.192c.037.26.101.517.19.764.042.113.095.223.147.332a.687.687 0 0 1 .15.153 13.828 13.828 0 0 0 3.545 3.545 13.96 13.96 0 0 0 3.72 1.805l-.802-.802a.624.624 0 0 1 0-.88.639.639 0 0 1 .88 0l1.636 1.635a9.365 9.365 0 0 0 .484-3.342c-.021-.425-.055-1.135-.343-1.992-.155-.463-.624-1.865-1.955-2.914-1.251-.984-2.67-1.194-3.644-1.194z" fill="#555" fill-rule="evenodd" id="shape">
+             </path>
+            </g>
+            <defs>
+             <clippath id="clip0_144_556">
+              <path d="M0 0h48v48H0z" fill="#fff">
+              </path>
+             </clippath>
+            </defs>
+           </svg>
+          </i>
+         </div>
+         <div class="promote-registration-banner-body">
+          <div class="promote-registration-banner-title lead">
+           Доступен поиск только по ключевым словам
+          </div>
+          <div class="promote-registration-banner-text">
+           Зарегистрируйтесь, чтобы использовать дополнительные фильтры, комбинированные запросы и шаблоны поиска
+          </div>
+         </div>
+         <div class="promote-registration-banner-button">
+          <a class="ga-register-five-minutes-link btn btn-promo" href="/request/application.html">
+           <span class="btn-txt">
+            Зарегистрироваться
+           </span>
+          </a>
+         </div>
+        </div>
+       </section>
+      </div>
+      <div class="search">
+       <div class="fixCol fixCol-right">
+        <div class="left-col">
+         <div class="box primaryBg">
+          <form action="" data-empty="0" data-enabled-js-validation="1" id="search-form" name="search_form">
+           <div class="searchBar">
+            <div class="searchBar-field">
+             <div class="form-grp">
+              <label class="label-ctrl-hid">
+               Поиск
+              </label>
+              <div class="form-field">
+               <div class="form-inline">
+                <div class="row">
+                 <div class="col12">
+                  <div class="form-grp">
+                   <div class="form-field">
+                    <input class="js-clear_input form-ctrl" data-custom-error-messages-texts='{"correctSearchRequest":"Поисковый запрос не может состоять только из исключений"}' data-error-message-position="top" data-is-validate-submit-only="0" data-js-validators="maxLength(255)" id="f_keyword" name="f_keyword" placeholder="Введите поисковый запрос или номер процедуры" type="text" value=""/>
+                   </div>
+                  </div>
+                 </div>
+                </div>
+               </div>
+              </div>
+             </div>
+            </div>
+            <input class="form-ctrl" name="searching" type="hidden" value="1"/>
+            <div class="searchBar-ctrl">
+             <input class="btn btn-primary" id="search_button" type="submit" value="Найти"/>
+            </div>
+           </div>
+           <div class="search-examples">
+            <div class="row">
+             <div class="col9">
+              <small>
+               Например:
+              </small>
+              <li>
+               <small>
+                <span class="apseudo search-example">
+                 трубы
+                </span>
+                ,
+               </small>
+              </li>
+              <li>
+               <small>
+                <span class="apseudo search-example">
+                 СМР
+                </span>
+                ,
+               </small>
+              </li>
+              <li>
+               <small>
+                <span class="apseudo search-example">
+                 кредитные линии
+                </span>
+                ,
+               </small>
+              </li>
+              <li>
+               <small>
+                <span class="apseudo search-example">
+                 Полиметалл
+                </span>
+                ,
+               </small>
+              </li>
+              <li>
+               <small>
+                <span class="apseudo search-example" title="Поиск по началу слова">
+                 смаз*
+                </span>
+                ,
+               </small>
+              </li>
+              <li>
+               <small>
+                <span class="apseudo search-example" title="Поиск по части слова">
+                 *пожар*
+                </span>
+                ,
+               </small>
+              </li>
+              <li>
+               <small>
+                <span class="apseudo search-example" title="Поиск одного слова с исключением другого">
+                 трубы !стальные
+                </span>
+                ,
+               </small>
+              </li>
+              <li>
+               <small>
+                <span class="apseudo search-example" title="Поиск по точному соответствию слова">
+                 "электрод"
+                </span>
+                ,
+               </small>
+              </li>
+              <li>
+               <small>
+                <span class="apseudo search-example" title="Поиск по точному соответствию фразы">
+                 "Т Плюс"
+                </span>
+               </small>
+              </li>
+             </div>
+             <div class="col3 txt-right">
+              <small>
+               <a href="/help/Поиск_торговых_процедур" id="search-features-trigger" target="_blank">
+                Все возможности поиска
+               </a>
+              </small>
+             </div>
+            </div>
+           </div>
+           <!-- поисковая строка с контролами -->
+           <div class="search-filter">
+            <div class="row">
+             <div class="col5">
+              <div class="form-grp">
+               <label class="label-ctrl-hid" for="map_country">
+                Введите название региона
+               </label>
+               <div class="form-field">
+                <select class="form-ctrl--s js-clear_select form-ctrl" data-config='{"hideSelected":0,"placeholder":"Введите название региона","removeButton":1,"preventEmptyValue":0,"plugins":{"data_attributes_for_options":"data_attributes_for_options","disable_auto_sort":"disable_auto_sort"},"noResultMessage":"ничего не найдено","removeButtonTitle":"Удалить","loadOnce":true,"loadOnInit":true,"allowEmptyOption":false,"url":"\/service\/region\/"}' data-default_value="643" data-error-message-position="right" disabled="1" id="map_country" multiple="multiple" name="map_country[]">
+                 <option disabled="disabled" selected="" value="">
+                  Введите название региона
+                 </option>
+                </select>
+               </div>
+              </div>
+             </div>
+             <div class="col7">
+              <div class="fixCol fixCol-left">
+               <div class="left-col">
+                <div class="form-grp">
+                 <label class="label-ctrl-hid" for="company_type">
+                  Выберите тип компании
+                 </label>
+                 <div class="form-field">
+                  <select class="form-ctrl--s js-clear_select form-ctrl" data-config='{"hideSelected":0,"placeholder":"","removeButton":1,"preventEmptyValue":0,"plugins":{"data_attributes_for_options":"data_attributes_for_options"},"noResultMessage":"ничего не найдено","removeButtonTitle":"Удалить","disableMobileKeyboards":"true"}' data-default_value="2" data-error-message-position="right" disabled="1" id="company_type" name="company_type">
+                   <option selected="" value="2">
+                    Организатор
+                   </option>
+                   <option value="1">
+                    Заказчик
+                   </option>
+                  </select>
+                 </div>
+                </div>
+               </div>
+               <div class="right-col nowrap">
+                <fieldset class="form-inline">
+                 <div class="col7 form-grp company-type as-hidden" data-company-type="1">
+                  <label class="label-ctrl-hid" for="company_name">
+                   Введите название или ИНН заказчика
+                  </label>
+                  <div class="form-field">
+                   <select class="form-ctrl--s js-clear_select form-ctrl" data-config='{"searchInput":true,"openOnFocus":1,"placeholder":"Введите название или ИНН заказчика","requestData":"","method":"GET","valueField":"value","searchField":["text","inn"],"labelField":"text","noResultMessage":"ничего не найдено","removeButtonTitle":"Удалить","minQueryLength":2,"allowEmptyOption":false,"url":"\/api\/search\/organizations\/?action=SearchCustomer"}' data-error-message-position="right" disabled="1" id="company_name" name="customer_id">
+                    <option disabled="disabled" selected="" value="">
+                     Введите название или ИНН заказчика
+                    </option>
+                   </select>
+                  </div>
+                 </div>
+                 <div class="col7 form-grp company-type" data-company-type="2">
+                  <label class="label-ctrl-hid" for="organizer_name">
+                   Введите название или ИНН организатора
+                  </label>
+                  <div class="form-field">
+                   <select class="form-ctrl--s js-clear_select form-ctrl" data-config='{"searchInput":true,"openOnFocus":1,"placeholder":"Введите название или ИНН организатора","requestData":"","method":"GET","valueField":"value","searchField":["text","inn"],"labelField":"text","noResultMessage":"ничего не найдено","removeButtonTitle":"Удалить","minQueryLength":2,"allowEmptyOption":false,"url":"\/api\/search\/organizations\/?action=SearchOrganizer"}' data-error-message-position="right" disabled="1" id="organizer_name" name="firm_id">
+                    <option disabled="disabled" selected="" value="">
+                     Введите название или ИНН организатора
+                    </option>
+                   </select>
+                  </div>
+                 </div>
+                 <div class="checkbox customcheck checkbox--s js-clear_check">
+                  <label for="include_firm_tree">
+                   <input data-error-message-position="right" disabled="" id="include_firm_tree" name="include_firm_tree" text="включая подчинённые" type="checkbox" value="1"/>
+                   включая подчинённые
+                  </label>
+                 </div>
+                </fieldset>
+               </div>
+              </div>
+             </div>
+            </div>
+            <div class="row">
+             <div class="col5">
+              <div class="fieldType">
+               <div class="fieldType-field">
+                <div class="form-grp">
+                 <label class="label-ctrl-hid" for="price_start">
+                 </label>
+                 <div class="form-field">
+                  <input class="form-ctrl--s js-clear_input form-ctrl" data-change-digits="data-change-digits" data-custom-error-messages-texts='{"negative":"Значение не может быть меньше 0","numericVal":"Значение должно быть числом"}' data-error-message-position="right" data-numbers-type="positive" disabled="1" id="price_start" maxlength="26" name="price_start" placeholder="Цена лота от" type="text" value=""/>
+                 </div>
+                </div>
+                <div class="form-grp">
+                 <label class="label-ctrl-hid" for="price_end">
+                 </label>
+                 <div class="form-field">
+                  <input class="form-ctrl--s js-clear_input form-ctrl" data-change-digits="data-change-digits" data-custom-error-messages-texts='{"negative":"Значение не может быть меньше 0","numericVal":"Значение должно быть числом"}' data-error-message-position="right" data-numbers-type="positive" disabled="1" id="price_end" maxlength="26" name="price_end" placeholder="до" type="text" value=""/>
+                 </div>
+                </div>
+               </div>
+               <div class="fieldType-ctrl">
+                <div class="form-grp">
+                 <label class="label-ctrl-hid" for="control_689083da5104e">
+                 </label>
+                 <div class="form-field">
+                  <select class="form-ctrl--s js-clear_select type-ctrl form-ctrl" data-config="[]" data-default_value="0" data-error-message-position="right" data-fluid-dropdown="true" data-item-tpl="selectize-item-tpl" data-option-tpl="selectize-option-tpl" disabled="1" id="control_689083da5104e" name="price_currency">
+                   <option data-data='{"symbol":"руб.","wrapClass":"priceRu","name":"рубль"}' selected="" value="0">
+                   </option>
+                   <option data-data='{"symbol":"$","wrapClass":"priceUsd","name":"доллар"}' value="1">
+                   </option>
+                   <option data-data='{"symbol":"€","wrapClass":"priceEur","name":"евро"}' value="2">
+                   </option>
+                   <option data-data='{"symbol":"%","wrapClass":"","name":"процент"}' value="3">
+                   </option>
+                   <option data-data='{"symbol":"грн","wrapClass":"priceUah","name":"гривна"}' value="4">
+                   </option>
+                   <option data-data='{"symbol":"сом","wrapClass":"priceKgs","name":"киргизский"}' value="5">
+                   </option>
+                   <option data-data='{"symbol":"TL","wrapClass":"priceTry","name":"турецкая лира"}' value="6">
+                   </option>
+                   <option data-data='{"symbol":"тңг","wrapClass":"priceKzt","name":"тенге"}' value="7">
+                   </option>
+                   <option data-data='{"symbol":"A$","wrapClass":"priceAud","name":"австралийский доллар"}' value="8">
+                   </option>
+                   <option data-data='{"symbol":"man.","wrapClass":"priceAzn","name":"азербайджанский манат"}' value="9">
+                   </option>
+                   <option data-data='{"symbol":"դր","wrapClass":"priceAmd","name":"драм"}' value="10">
+                   </option>
+                   <option data-data='{"symbol":"Br","wrapClass":"priceByr","name":"белорусский рубль"}' value="11">
+                   </option>
+                   <option data-data='{"symbol":"лв","wrapClass":"priceBgn","name":"болгарский лев"}' value="12">
+                   </option>
+                   <option data-data='{"symbol":"R$","wrapClass":"priceBrl","name":"реал"}' value="13">
+                   </option>
+                   <option data-data='{"symbol":"Ft","wrapClass":"priceHuf","name":"форинт"}' value="14">
+                   </option>
+                   <option data-data='{"symbol":"DKK","wrapClass":"priceDkk","name":"датская крона"}' value="15">
+                   </option>
+                   <option data-data='{"symbol":"₹","wrapClass":"priceInr","name":"рупия"}' value="16">
+                   </option>
+                   <option data-data='{"symbol":"C$","wrapClass":"priceCad","name":"канадский доллар"}' value="17">
+                   </option>
+                   <option data-data='{"symbol":"圆","wrapClass":"priceCny","name":"юань"}' value="18">
+                   </option>
+                   <option data-data='{"symbol":"₩","wrapClass":"priceKrw","name":"вона"}' value="19">
+                   </option>
+                   <option data-data='{"symbol":"MDL","wrapClass":"priceMdl","name":"молдавский лей"}' value="20">
+                   </option>
+                   <option data-data='{"symbol":"NOK","wrapClass":"priceNok","name":"норвежская крона"}' value="21">
+                   </option>
+                   <option data-data='{"symbol":"zł","wrapClass":"pricePln","name":"злотый"}' value="22">
+                   </option>
+                   <option data-data='{"symbol":"RON","wrapClass":"priceRon","name":"румынский лей"}' value="23">
+                   </option>
+                   <option data-data='{"symbol":"S$","wrapClass":"priceSgd","name":"сингапурский доллар"}' value="24">
+                   </option>
+                   <option data-data='{"symbol":"£","wrapClass":"priceGbp","name":"фунт"}' value="25">
+                   </option>
+                   <option data-data='{"symbol":"смн.","wrapClass":"priceTjs","name":"сомони"}' value="26">
+                   </option>
+                   <option data-data='{"symbol":"TMT","wrapClass":"priceTmt","name":"новый туркменский манат"}' value="27">
+                   </option>
+                   <option data-data='{"symbol":"сўм","wrapClass":"priceUzs","name":"сум"}' value="28">
+                   </option>
+                   <option data-data='{"symbol":"Kč","wrapClass":"priceCzk","name":"чешская крона"}' value="29">
+                   </option>
+                   <option data-data='{"symbol":"SEK","wrapClass":"priceSek","name":"шведская крона"}' value="30">
+                   </option>
+                   <option data-data='{"symbol":"sFr","wrapClass":"priceChf","name":"швейцарский франк"}' value="31">
+                   </option>
+                   <option data-data='{"symbol":"R","wrapClass":"priceZar","name":"рэнд"}' value="32">
+                   </option>
+                   <option data-data='{"symbol":"¥","wrapClass":"priceJpy","name":"Иена"}' value="33">
+                   </option>
+                   <option data-data='{"symbol":"৳","wrapClass":"priceBdt","name":"бангладешская така"}' value="34">
+                   </option>
+                   <option data-data='{"symbol":"LE","wrapClass":"priceEgp","name":"египетский фунт"}' value="35">
+                   </option>
+                   <option data-data='{"symbol":"﷼","wrapClass":"priceIrr","name":"иранский риал"}' value="37">
+                   </option>
+                   <option data-data='{"symbol":"DH","wrapClass":"priceAed","name":"дирхам ОАЭ"}' value="38">
+                   </option>
+                   <option data-data='{"symbol":"₫","wrapClass":"priceVnd","name":"вьетнамский донг"}' value="39">
+                   </option>
+                   <option data-data='{"symbol":"HK$","wrapClass":"priceHkd","name":"гонконгский доллар"}' value="40">
+                   </option>
+                   <option data-data='{"symbol":"₾","wrapClass":"priceGel","name":"грузинский лари"}' value="41">
+                   </option>
+                   <option data-data='{"symbol":"Rp","wrapClass":"priceIdr","name":"индонезийская рупия"}' value="42">
+                   </option>
+                   <option data-data='{"symbol":"QR","wrapClass":"priceQar","name":"катарский риал"}' value="43">
+                   </option>
+                   <option data-data='{"symbol":"$","wrapClass":"priceNzd","name":"новозеландский доллар"}' value="45">
+                   </option>
+                   <option data-data='{"symbol":"SDR","wrapClass":"priceXdr","name":"СДР (специальные права заимствования)"}' value="46">
+                   </option>
+                   <option data-data='{"symbol":"дин","wrapClass":"priceRsd","name":"сербский динар"}' value="47">
+                   </option>
+                   <option data-data='{"symbol":"฿","wrapClass":"priceThb","name":"таиландский бат"}' value="49">
+                   </option>
+                  </select>
+                  <script data-tpl="selectize-option-tpl" type="text/html">
+                   <div class="selectize-option">
+				{{if wrapClass}}
+				<span class="${wrapClass}">${symbol}</span>
+				{{else}}
+				${symbol}
+				{{/if}}
+				<span class="currency">${name}</span>
+			</div>
+                  </script>
+                  <script data-tpl="selectize-item-tpl" type="text/html">
+                   {{if wrapClass}}
+			<span class="${wrapClass}">${symbol}</span>
+			{{else}}
+			<span>${symbol}</span>
+			{{/if}}
+                  </script>
+                 </div>
+                </div>
+               </div>
+              </div>
+             </div>
+             <div class="col7">
+              <div class="fixCol fixCol-left">
+               <div class="left-col">
+                <div class="form-grp">
+                 <label class="label-ctrl-hid" for="published">
+                  Опубликовано
+                 </label>
+                 <div class="form-field">
+                  <select class="form-ctrl--s js-clear_select form-ctrl" data-config='{"hideSelected":0,"placeholder":"","removeButton":1,"preventEmptyValue":0,"plugins":{"data_attributes_for_options":"data_attributes_for_options"},"noResultMessage":"ничего не найдено","removeButtonTitle":"Удалить","disableMobileKeyboards":"true"}' data-default_value="1" data-error-message-position="right" disabled="1" id="published" name="date">
+                   <option value="1">
+                    Опубликовано
+                   </option>
+                   <option value="2">
+                    Актуально
+                   </option>
+                   <option value="3">
+                    Изменено
+                   </option>
+                  </select>
+                 </div>
+                </div>
+               </div>
+               <div class="right-col">
+                <fieldset class="form-horizontal">
+                 <div class="row">
+                  <div class="col12">
+                   <div class="form-inline-comb">
+                    <div class="row">
+                     <div class="col6">
+                      <div class="form-grp--s form-grp">
+                       <div class="form-field">
+                        <div class="datetime-picker datetime-picker--100w form-ctrl--s" data-config='{"datetimepicker":{"dateFormat":"d.m.Y","pairInput":"#control_689083da51800","rangeType":"min","defaultHour":0,"defaultMinute":0,"defaultSeconds":0}}'>
+                         <div class="form-field">
+                          <div class="label-ctrl" data-type="min">
+                           с
+                          </div>
+                          <div class="datetime-picker-trigger">
+                           <i class="icoS ico" data-ico="calendar-s">
+                            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                             <g fill-rule="evenodd" id="Иконки/20/calendar-s">
+                              <path d="M2 10.706v-.941h3.765V6H18v4.705h-3.765v3.766H2v-3.765zm.941 0v2.823h2.824v-2.823H2.94zM17.06 6.94h-2.824v2.824h2.824V6.94zm-3.765 0h-2.823v2.824h2.823V6.94zm0 6.588v-2.823h-2.823v2.823h2.823zM9.53 6.941H6.706v2.824h2.823V6.94zm0 6.588v-2.823H6.706v2.823h2.823z" id="Combined-Shape">
+                              </path>
+                             </g>
+                            </svg>
+                           </i>
+                          </div>
+                          <input class="datetime-picker--100w form-ctrl--s form-ctrl" data-error-message-position="right" disabled="1" id="control_689083da517f4" name="date_start_dmy" placeholder="__.__.____" type="text" value=""/>
+                         </div>
+                        </div>
+                       </div>
+                      </div>
+                     </div>
+                     <div class="col6">
+                      <div class="form-grp--s form-grp">
+                       <div class="form-field">
+                        <div class="datetime-picker datetime-picker--100w form-ctrl--s" data-config='{"datetimepicker":{"dateFormat":"d.m.Y","pairInput":"#control_689083da517f4","rangeType":"max","defaultHour":23,"defaultMinute":59,"defaultSeconds":59}}'>
+                         <div class="form-field">
+                          <div class="label-ctrl" data-type="max">
+                           до
+                          </div>
+                          <div class="datetime-picker-trigger">
+                           <i class="icoS ico" data-ico="calendar-s">
+                            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                             <g fill-rule="evenodd" id="Иконки/20/calendar-s">
+                              <path d="M2 10.706v-.941h3.765V6H18v4.705h-3.765v3.766H2v-3.765zm.941 0v2.823h2.824v-2.823H2.94zM17.06 6.94h-2.824v2.824h2.824V6.94zm-3.765 0h-2.823v2.824h2.823V6.94zm0 6.588v-2.823h-2.823v2.823h2.823zM9.53 6.941H6.706v2.824h2.823V6.94zm0 6.588v-2.823H6.706v2.823h2.823z" id="Combined-Shape">
+                              </path>
+                             </g>
+                            </svg>
+                           </i>
+                          </div>
+                          <input class="datetime-picker--100w form-ctrl--s form-ctrl" data-error-message-position="right" disabled="1" id="control_689083da51800" name="date_end_dmy" placeholder="__.__.____" type="text" value=""/>
+                         </div>
+                        </div>
+                       </div>
+                      </div>
+                     </div>
+                    </div>
+                   </div>
+                  </div>
+                 </div>
+                </fieldset>
+               </div>
+              </div>
+             </div>
+            </div>
+           </div>
+           <div class="search-ctrls">
+            <div class="row">
+             <div class="col5">
+              <fieldset class="form-inline">
+               <div class="checkbox customcheck checkbox--s js-clear_check">
+                <label for="trade_buy">
+                 <input data-error-message-position="right" disabled="" id="trade_buy" name="" text="Закупки" type="checkbox" value="1"/>
+                 Закупки
+                </label>
+               </div>
+               <div class="checkbox customcheck checkbox--s js-clear_check">
+                <label for="trade_sell">
+                 <input data-error-message-position="right" disabled="" id="trade_sell" name="" text="Продажи" type="checkbox" value="1"/>
+                 Продажи
+                </label>
+               </div>
+               <input class="form-ctrl" data-error-message-position="right" id="trade_type_hidden" name="trade" type="hidden" value="all"/>
+              </fieldset>
+             </div>
+             <div class="col7">
+              <fieldset class="form-inline">
+               <div class="checkbox customcheck checkbox--s js-clear_check">
+                <label for="show_trades_for_smp">
+                 <input data-error-message-position="right" disabled="" id="show_trades_for_smp" name="show_trades_for_smp" text="Для МСП" type="checkbox" value="1"/>
+                 Для МСП
+                </label>
+               </div>
+               <div class="checkbox customcheck checkbox--s js-clear_check">
+                <label for="purchase_223fz">
+                 <input data-error-message-position="right" disabled="" id="purchase_223fz" name="purchase_223fz" text="223-ФЗ" type="checkbox" value="1"/>
+                 223-ФЗ
+                </label>
+               </div>
+              </fieldset>
+             </div>
+            </div>
+           </div>
+           <div class="divider">
+           </div>
+           <div class="search-ctrls">
+            <div class="row">
+             <div class="col9">
+              <input class="btn btn-s btn-default" id="submit_filter_button" type="submit" value="Применить фильтры"/>
+              <button class="js-save-template save_button btn btn-s btn-link" id="save_req_button" type="button">
+               <i class="icoS ico" data-ico="disc_floppy_save-s">
+                <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                 <g fill-rule="evenodd" id="Иконки/20/disc_floppy_save-s">
+                  <path d="M6 9h9v8h2V5h1v13H2V3h1v14h2V9h1zm0 1v7h8v-7H6zm7-3H6V3H3V2h12v1h-1v4h-1zm0-1V3H7v3h6zm3-2h1v1h-1V4zm-1-1h1v1h-1V3zm-5 0h2v3h-2V3zm2.98 8v1h-6v-1h6zm0 2v1h-6v-1h6zm0 2v1h-6v-1h6z" id="Combined-Shape">
+                  </path>
+                 </g>
+                </svg>
+               </i>
+               <span class="btn-txt">
+                Сохранить шаблон поиска
+               </span>
+              </button>
+              <span class="tip-content" id="no_filters_message">
+               Заполните хотя бы один фильтр
+              </span>
+             </div>
+             <div class="col3 txt-right">
+              <a class="clear_button btn btn-s btn-link" disabled="1" href="/market/" id="clear_button">
+               <i class="icoS ico" data-ico="cancel-s">
+                <svg viewbox="0 0 21 21" xmlns="http://www.w3.org/2000/svg">
+                 <g id="Symbols">
+                  <g id="cancel-s">
+                   <g id="Group" transform="translate(4 4)">
+                    <path d="M11.684.452l.864.864L1.316 12.548l-.864-.864z" id="Rectangle-10">
+                    </path>
+                    <path d="M12.548 11.684l-.864.864L.452 1.316l.864-.864z" id="Rectangle-10-Copy">
+                    </path>
+                   </g>
+                  </g>
+                 </g>
+                </svg>
+               </i>
+               <span class="btn-txt">
+                Сбросить поиск
+               </span>
+              </a>
+             </div>
+            </div>
+           </div>
+           <input class="form-ctrl" data-error-message-position="right" id="status_show" name="show" type="hidden" value=""/>
+           <input class="form-ctrl" data-error-message-position="right" id="status_search" name="searching" type="hidden" value="1"/>
+          </form>
+         </div>
+         <div class="search-stat">
+          <div class="search-stat-item">
+           <i class="icoM ico" data-ico="stopwatch-m">
+            <svg viewbox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g id="thin-0027_stopwatch_timer_running_time" transform="translate(-1)">
+               <g id="Group" transform="translate(4.167)">
+                <path d="M38.798 15.761h-.002c-1.026-.002-4.482-4.18-4.5-4.222a1.07 1.07 0 0 1 .22-1.15l2.634-2.67a1.61 1.61 0 0 1 .866-.462c.43-.074.91.081 1.195.38l3.064 3.104c.297.297.429.725.354 1.17a1.6 1.6 0 0 1-.452.867l-2.633 2.67a1.056 1.056 0 0 1-.746.313zm-2.134-4.583a69.32 69.32 0 0 0 2.083 2.112l1.558-1.58-2.083-2.11-1.558 1.578zM19.973 31.38a1.042 1.042 0 0 1-.747-1.768l10.18-10.471a1.042 1.042 0 0 1 1.494 1.452L20.72 31.065a1.04 1.04 0 0 1-.747.315z" id="Shape">
+                </path>
+                <path d="M20.92 49.725c-10.997 0-19.943-9.061-19.943-20.2 0-11.138 8.946-20.199 19.944-20.199s19.946 9.06 19.946 20.199c0 11.139-8.948 20.2-19.946 20.2zm0-38.315c-9.848 0-17.86 8.126-17.86 18.115 0 9.99 8.012 18.117 17.86 18.117 9.85 0 17.864-8.128 17.864-18.117S30.77 11.41 20.92 11.41z" id="Shape">
+                </path>
+                <path d="M23.958 11.656a1.041 1.041 0 0 1-1.041-1.042V7.292a1.04 1.04 0 0 1 1.041-1.042H25V2.083h-8.333V6.25h1.041c.576 0 1.042.466 1.042 1.042v3.322a1.041 1.041 0 1 1-2.083 0v-2.28h-1.042a1.041 1.041 0 0 1-1.042-1.042V2.083C14.583.935 15.518 0 16.667 0H25c1.15 0 2.083.935 2.083 2.083v5.209a1.04 1.04 0 0 1-1.041 1.041H25v2.281c0 .576-.466 1.042-1.042 1.042z" id="Shape">
+                </path>
+               </g>
+              </g>
+             </g>
+            </svg>
+           </i>
+           <div class="search-stat-item-txt" id="actual_short_stat">
+            <div class="strong">
+             Актуальных лотов: 6913
+            </div>
+            <div class="short_statistics_chunk" style="display: block;">
+             1515 на 29,3 млрд. руб., 5398 — без цены
+            </div>
+           </div>
+          </div>
+          <div class="search-stat-item">
+           <i class="icoM ico" data-ico="archive-box-m">
+            <svg viewbox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g id="thin-0106_clipboard_box_archive_documents" transform="translate(-53 -1)">
+               <g id="Group" transform="translate(53 1)">
+                <path d="M49.008 12.517c-.289 0-.577-.12-.782-.356l-8.722-9.966h-28.9L1.88 12.16a1.04 1.04 0 0 1-1.566-1.37L9.348.472a1.04 1.04 0 0 1 .783-.356h29.844c.3 0 .585.129.782.355l9.033 10.322a1.038 1.038 0 0 1-.782 1.725z" id="Shape">
+                </path>
+                <path d="M4.911 50C2.203 50 0 47.744 0 44.97V11.05C0 10.47.465 10 1.04 10h15.15c.575 0 1.04.47 1.04 1.05v4.882c0 1.405 1.105 2.548 2.46 3.068h10.62c1.356-.52 2.46-1.663 2.46-3.068V11.05c0-.58.465-1.05 1.04-1.05h15.15c.575 0 1.04.47 1.04 1.05v33.92c0 2.774-2.204 5.03-4.912 5.03H4.91zm-2.83-5.03c0 1.615 1.27 2.93 2.83 2.93h40.176c1.563 0 2.832-1.315 2.832-2.93V12.1H34.85v3.832c0 2.563-2.037 4.648-4.54 5.068H19.691c-2.504-.42-4.541-2.505-4.541-5.068V12.1H2.08v32.87z" id="Shape">
+                </path>
+                <path d="M30.31 33H19.69c-2.504 0-4.54-1.972-4.54-4.394v-3.61H1.04C.464 24.996 0 24.551 0 24s.465-1 1.04-1h15.15c.575 0 1.04.447 1.04.999v4.607c0 1.322 1.105 2.397 2.46 2.397h10.62c1.356 0 2.46-1.075 2.46-2.397v-4.607c0-.552.465-.999 1.04-.999h15.15c.575 0 1.04.447 1.04.999s-.465.997-1.04.997H34.85v3.61c0 2.422-2.038 4.394-4.54 4.394zm0 13H19.69c-2.504 0-4.54-1.972-4.54-4.394v-3.61H1.04C.464 37.997 0 37.55 0 36.999 0 36.447.465 36 1.04 36h15.15c.575 0 1.04.447 1.04.998v4.608c0 1.323 1.105 2.397 2.46 2.397h10.62c1.356 0 2.46-1.074 2.46-2.397v-4.608c0-.551.465-.998 1.04-.998h15.15c.575 0 1.04.447 1.04.998 0 .552-.465.999-1.04.999H34.85v3.61c0 2.421-2.038 4.393-4.54 4.393z" id="Shape">
+                </path>
+               </g>
+              </g>
+             </g>
+            </svg>
+           </i>
+           <div class="search-stat-item-txt" id="archive_short_stat">
+            <div class="strong">
+             Всего торговых процедур: 1973056
+            </div>
+            <div class="short_statistics_chunk" style="display: block;">
+             1331514 на 30,4 трлн. руб., 641542 — без цены
+            </div>
+           </div>
+          </div>
+          <div class="search-stat-item search-stat-item--last">
+           <a href="/market/statistics/?PAGEN_1=1" target="_blank">
+            <i class="icoM ico" data-ico="laptopGraph-m">
+             <svg viewbox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+              <g fill-rule="evenodd" id="Page-1">
+               <g id="thin-0331_computer_laptop_analytics_graph" transform="translate(0 7)">
+                <g id="Group">
+                 <path d="M44 25.963V2.532c-.096-.252-.302-.458-.556-.458H6.557c-.255 0-.461.206-.557.458v23.43c.096.574-.373 1.038-.952 1.038C4.468 27 4 26.536 4 25.963V2.532C4 1.136 5.147 0 6.557 0h36.887C44.854 0 46 1.136 46 2.532v23.43c0 .574-.469 1.038-1.048 1.038-.58 0-.952-.464-.952-1.037zM2.71 36C1.215 36 0 34.64 0 32.967v-2.8C0 29.522.466 29 1.042 29h21.377c.576 0 1.042.522 1.042 1.167V31h3.079v-.833c.001-.645.467-1.167 1.043-1.167h21.375c.576 0 1.042.522 1.042 1.167v2.8C50 34.64 48.783 36 47.29 36H2.71zM2 31v2.1c0 .496.28.9.627.9h44.744c.347 0 .629-.404.629-.9V31H28.596c-.19 1.266-.977 2.215-1.914 2.215h-3.363c-.938 0-1.722-.95-1.912-2.215H2z" id="Shape">
+                 </path>
+                 <path d="M12.77 16.606a2.425 2.425 0 0 1-2.416-2.428 2.425 2.425 0 0 1 2.416-2.428 2.425 2.425 0 0 1 2.416 2.428 2.425 2.425 0 0 1-2.416 2.428zm0-2.75a.33.33 0 0 0-.336.322c0 .355.672.355.672 0a.33.33 0 0 0-.336-.323zm8.095-2.398a2.425 2.425 0 0 1-2.416-2.428 2.424 2.424 0 0 1 2.416-2.427A2.424 2.424 0 0 1 23.28 9.03a2.425 2.425 0 0 1-2.416 2.428zm0-2.75a.329.329 0 0 0-.336.322c0 .355.672.355.672 0a.329.329 0 0 0-.336-.322zm8.095 15.25a2.424 2.424 0 0 1-2.415-2.428 2.422 2.422 0 0 1 2.415-2.426 2.424 2.424 0 0 1 2.417 2.426 2.426 2.426 0 0 1-2.417 2.428zm0-2.749a.328.328 0 0 0-.335.32c0 .363.672.356.672 0a.33.33 0 0 0-.337-.32zm8.094-6.074a2.424 2.424 0 0 1-2.415-2.428 2.424 2.424 0 0 1 2.415-2.428 2.426 2.426 0 0 1 2.417 2.428 2.426 2.426 0 0 1-2.417 2.428zm0-2.75a.33.33 0 0 0-.335.322c0 .359.674.354.672 0a.33.33 0 0 0-.337-.323z" id="Shape">
+                 </path>
+                 <path d="M13.93 14.494c-.346 0-.684-.175-.881-.493a1.06 1.06 0 0 1 .327-1.451l5.56-3.535a1.032 1.032 0 0 1 1.433.33 1.06 1.06 0 0 1-.327 1.452l-5.56 3.535a1.03 1.03 0 0 1-.552.162z" id="Shape">
+                 </path>
+                 <path d="M28.214 21.431c-.337 0-.67-.166-.87-.475L20.743 10.76a1.06 1.06 0 0 1 .3-1.457 1.03 1.03 0 0 1 1.439.304L29.083 19.8a1.062 1.062 0 0 1-.298 1.458 1.025 1.025 0 0 1-.57.172z" id="Shape">
+                 </path>
+                 <path d="M29.888 21.573a1.02 1.02 0 0 1-.707-.281 1.058 1.058 0 0 1-.055-1.487l6.218-6.78a1.032 1.032 0 0 1 1.468-.055c.423.395.447 1.06.055 1.487l-6.217 6.779a1.03 1.03 0 0 1-.762.337z" id="Shape">
+                 </path>
+                </g>
+               </g>
+              </g>
+             </svg>
+            </i>
+            <div class="search-stat-item-txt">
+             <div>
+              Подробная статистика
+              <br/>
+              торговой площадки
+             </div>
+            </div>
+           </a>
+          </div>
+         </div>
+        </div>
+        <div class="right-col">
+         <div class="ajax-service" data-config='{"url":"\/service\/provider\/banner\/?banner_type=1&amp;placement_id[]=3","name":"banner_1","auto_replace":true,"loader_type":"empty"}'>
+         </div>
+        </div>
+       </div>
+       <div class="search-urgency-ctrls" id="search-result">
+        <div class="btn-grp" id="lots_status_btn_group">
+         <a class="active btn btn-default" data-status="actual" href="/market/?PAGEN_1=1" target="_blank">
+          <span class="btn-txt">
+           Актуально • 6 913
+          </span>
+         </a>
+         <a class="btn btn-default" data-status="archive" href="/market/?PAGEN_1=1&amp;show=archive" target="_blank">
+          <span class="btn-txt">
+           В архиве • 1 966 143
+          </span>
+         </a>
+         <a class="btn btn-default" data-status="all" href="/market/?PAGEN_1=1&amp;show=all" target="_blank">
+          <span class="btn-txt">
+           Все • 1 973 056
+          </span>
+         </a>
+        </div>
+       </div>
+      </div>
+      <style>
+       .your-region-label 
+					.tip-text { text-transform: none !important; }
+      </style>
+      <style>
+       .favorite-column { 
+					padding: 0;
+					text-align: right;
+				}
+      </style>
+      <table class="table table-hover table-filled search-results" data-init="" data-show_horizontal_header="0" data-show_vertical_header="0" data-table-nav-init="">
+       <thead>
+        <tr>
+         <th>
+          Название процедуры
+         </th>
+         <th style="min-width: 240px;">
+          Организатор
+         </th>
+         <th class="nowrap">
+          <a href="/market/?PAGEN_1=1&amp;order_by=1&amp;order_dir=1" rel="nofollow" title="Сортировать по возрастанию">
+           Опубликовано
+          </a>
+          <img alt="Отсортировано по убыванию" border="0" height="7" src="/images/desc_order.gif" width="7"/>
+         </th>
+         <th class="nowrap">
+          <a href="/market/?PAGEN_1=1&amp;order_by=2&amp;order_by_prev=1&amp;order_dir_prev=0" rel="nofollow" title="Сортировать по убыванию">
+           Актуально до
+          </a>
+         </th>
+         <th class="nowrap">
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          <small style="color: #AAA;">
+           Экспертиза промышленной безопасности
+          </small>
+          <br>
+           <a class="search-results-title visited" href="/market/tekhnicheskoe-osvidetelstvovanie-kotel-parovoi-dkvr-20-13-reg/tender-4126790/#btid=2&amp;sqh=620cc1e247a355778ff86319f2e9ce7bb9a138a3&amp;tsid=4126790004" target="_blank">
+            Запрос предложений № 4126790
+            <div class="search-results-title-desc">
+             Техническое освидетельствование.
+Котел паровой ДКВР-20-13 рег. № 8638, зав. № 9459
+Подробное описание в техническом задании.
+            </div>
+           </a>
+          </br>
+         </td>
+         <td>
+          <a class="visited" href="/firms/ao-tiazhmash/511/" target="_blank">
+           АО "ТЯЖМАШ"
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:49
+         </td>
+         <td class="nowrap">
+          11.08.2025 10:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126790004" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <small style="color: #AAA;">
+           Гидравлическое оборудование
+          </small>
+          <br/>
+          <a class="search-results-title visited" href="/market/raspredelitel-rs214-mi000126-gidravlicheskaia-lebedka/tender-4126784/#btid=2&amp;sqh=620cc1e247a355778ff86319f2e9ce7bb9a138a3&amp;tsid=4126784004" target="_blank">
+           Запрос предложений № 4126784
+           <div class="search-results-title-desc">
+            Распределитель RS214 MI000126; Гидравлическая лебедка IYJ2.52.5-18-126-10-ZPN
+Распределитель RS214 MI000126; Гидравлическая лебедка IYJ2.52.5-18-126-10-ZPN
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/ao-grk-zapadnaia/667475/" target="_blank">
+           АО ГРК "ЗАПАДНАЯ"
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:46
+         </td>
+         <td class="nowrap">
+          11.08.2025 12:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126784004" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <small style="color: #AAA;">
+           Трубопроводная арматура металл.
+          </small>
+          <br/>
+          <a class="search-results-title visited" href="/market/metalloprokat-zaiavki-mg-015674-015717-lot-000000002032/tender-4126781/#btid=2&amp;sqh=620cc1e247a355778ff86319f2e9ce7bb9a138a3&amp;tsid=4126781004" target="_blank">
+           Запрос предложений № 4126781
+           <div class="search-results-title-desc">
+            Металлопрокат Заявки МГ-015674, 015717 Лот 000000002032
+Металлопрокат Заявки МГ-015674, 015717 Лот 000000002032
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/ao-ik-arlan/333922/" target="_blank">
+           АО "ИК "АРЛАН"
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:43
+         </td>
+         <td class="nowrap">
+          11.08.2025 12:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126781004" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <small style="color: #AAA;">
+           Инженерные коммуникации (пар, газ, вода, канализация)
+          </small>
+          <br/>
+          <a class="search-results-title visited" href="/market/vypolnenie-proektno-izyskatelskikh-rabot-na-ob-ekte-razvitie/tender-4126782/#btid=2&amp;sqh=620cc1e247a355778ff86319f2e9ce7bb9a138a3&amp;tsid=4126782004" target="_blank">
+           Запрос предложений № 4126782
+           <div class="search-results-title-desc">
+            Выполнение проектно-изыскательских работ на объекте: "Развитие, реконструкция и модернизация систем коммунального водоснабжения и (или) водоотведения"
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/ooo-alabuga-development/416157/" target="_blank">
+           ООО "АЛАБУГА ДЕВЕЛОПМЕНТ"
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:42
+         </td>
+         <td class="nowrap">
+          07.08.2025 10:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126782004" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <small style="color: #AAA;">
+           Запчасти к автотранспорту и спецтехнике
+          </small>
+          <br/>
+          <a class="search-results-title visited" href="/market/kovsh-hitachi-zx870-5g-po-tekh-zadaniiu/tender-4126777/#btid=2&amp;sqh=620cc1e247a355778ff86319f2e9ce7bb9a138a3&amp;tsid=4126777004" target="_blank">
+           Запрос предложений № 4126777
+           <div class="search-results-title-desc">
+            Ковш HITACHI ZX870-5G ( по тех. заданию)
+Ковш HITACHI ZX870-5G
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/ao-grk-zapadnaia/667475/" target="_blank">
+           АО ГРК "ЗАПАДНАЯ"
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:40
+         </td>
+         <td class="nowrap">
+          11.08.2025 12:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126777004" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <small style="color: #AAA;">
+           Строительные материалы
+          </small>
+          <br/>
+          <a class="search-results-title visited" href="/market/postavka-plit-nastila-tramvainykh-putei/tender-4126764/#btid=2&amp;sqh=620cc1e247a355778ff86319f2e9ce7bb9a138a3&amp;tsid=4126764004" target="_blank">
+           Запрос предложений № 4126764
+           <div class="search-results-title-desc">
+            Поставка плит настила трамвайных путей
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/ooo-tkk/285596/" target="_blank">
+           ООО "ТКК"
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:40
+         </td>
+         <td class="nowrap">
+          25.08.2025 12:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126764004" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <small style="color: #AAA;">
+           Медицинские расходные материалы
+          </small>
+          <br/>
+          <a class="search-results-title visited" href="/market/sredstvo-dezinfitsiruiushchee-khloreksel-v-tabletkakh-2-7g-300-sht-upak/tender-4126757/#btid=2&amp;sqh=620cc1e247a355778ff86319f2e9ce7bb9a138a3&amp;tsid=4126757004" target="_blank">
+           Запрос предложений № 4126757
+           <div class="search-results-title-desc">
+            Средство дезинфицирующее Хлорэксель в таблетках (2.7г), 300 шт/упак.
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/ooo-td-polimetall/149032/" target="_blank">
+           ООО "ТД ПОЛИМЕТАЛЛ"
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:38
+         </td>
+         <td class="nowrap">
+          07.08.2025 12:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126757004" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <a class="search-results-title visited" href="/market/mg-011393-mg-011408-mednyi-kuporos/tender-4126775/#btid=2&amp;sqh=620cc1e247a355778ff86319f2e9ce7bb9a138a3&amp;tsid=4126775004" target="_blank">
+           Запрос предложений № 4126775
+           <div class="search-results-title-desc">
+            МГ-011393, МГ-011408. Медный купорос
+Закупка медного купороса для нужд ЗИФ.
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/ao-ik-arlan/333922/" target="_blank">
+           АО "ИК "АРЛАН"
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:36
+         </td>
+         <td class="nowrap">
+          11.08.2025 12:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126775004" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <small style="color: #AAA;">
+           Строительные материалы
+          </small>
+          <br/>
+          <a class="search-results-title visited" href="/market/zakupka-kacheli-p-obraz-sosna-2000kh1200kh2500mm-ao-oemk-im/tender-4126741/#btid=2&amp;sqh=620cc1e247a355778ff86319f2e9ce7bb9a138a3&amp;tsid=4126741004" target="_blank">
+           Запрос предложений № 4126741
+           <div class="search-results-title-desc">
+            Закупка: Качели П-образ. сосна 2000х1200х2500мм АО "ОЭМК им. А.А.Угарова" (согласно ТЗ во вложении), срок поставки октябрь.
+Закупка: Качели П-образ. сосна 2000х1200х2500мм АО "ОЭМК им. А.А.Угарова" (согласно ТЗ во вложении), срок поставки октябрь.
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/ooo-uk-metalloinvest/97383/" target="_blank">
+           ООО УК "МЕТАЛЛОИНВЕСТ"
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:35
+         </td>
+         <td class="nowrap">
+          11.08.2025 14:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126741004" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <a class="search-results-title visited" href="/app/market-next/25001072-lokalnye-ochistnye-sooruzheniia-priobretenie/tender-4126749/" target="_blank">
+           Запрос предложений № 4126749
+           <div class="search-results-title-desc">
+            25001072 - Локальные очистные сооружения - приобретение
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/ao-slpk/54720/" target="_blank">
+           АО «СЛПК»
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:34
+         </td>
+         <td class="nowrap">
+          08.08.2025 14:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126749458" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <small style="color: #AAA;">
+           Здания и сооружения (проектирование)
+          </small>
+          <br/>
+          <a class="search-results-title visited" href="/market/na-razrabotku-dokumentatsii-tekhnicheskogo-resheniia-po-rekonstruktsii/tender-4126737/#btid=2&amp;sqh=620cc1e247a355778ff86319f2e9ce7bb9a138a3&amp;tsid=4126737004" target="_blank">
+           Запрос предложений № 4126737
+           <div class="search-results-title-desc">
+            на разработку документации (технического решения) по реконструкции узлов сопряжений каркаса башни и ствола дымовой трубы Н=90м (инвентарный № 03203054) прокалочного цеха 
+ЭЛ6 Новосибирск
+Выполняется в соответствии с техническим заданием
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/el-6-novosibirsk/80436/" target="_blank">
+           Эл 6 Новосибирск
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:33
+         </td>
+         <td class="nowrap">
+          11.08.2025 06:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126737004" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <a class="search-results-title visited" href="/app/market-next/zapros-predlozhenii-na-postavku-radiatorov-dlia-chgrk-g-norilsk/tender-4126763/" target="_blank">
+           Запрос предложений № 4126763
+           <div class="search-results-title-desc">
+            Запрос предложений на поставку радиаторов для ЧГРК г. Норильск
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/ooo-fn-servis/167379/" target="_blank">
+           ООО "ФН СЕРВИС"
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:31
+         </td>
+         <td class="nowrap">
+          12.08.2025 13:25
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126763458" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <small style="color: #AAA;">
+           Автотранспорт
+          </small>
+          <br/>
+          <a class="search-results-title visited" href="/market/postavka-avtomobilia-furgona-2-kh-mestnogo-uaz-374195-zashchitnogo/tender-4126769/#btid=2&amp;sqh=620cc1e247a355778ff86319f2e9ce7bb9a138a3&amp;tsid=4126769004" target="_blank">
+           Запрос цен № 4126769
+           <div class="search-results-title-desc">
+            Поставка автомобиля (фургона, 2-х местного) УАЗ-374195 защитного цвета для нужд АГД ДАЙМОНДС, ГОК им.  В. Гриба в 2025 г.
+Поставка автомобиля (фургона, 2-х местного) УАЗ-374195 защитного цвета для нужд АГД ДАЙМОНДС, ГОК им.  В. Гриба в 2025 г.
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/ao-agd-daimonds/326900/" target="_blank">
+           АО "АГД ДАЙМОНДС"
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:31
+         </td>
+         <td class="nowrap">
+          06.08.2025 15:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126769004" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <small style="color: #AAA;">
+           Тара и упаковка. Упаковочные материалы.
+          </small>
+          <br/>
+          <a class="search-results-title visited" href="/market/postavka-polipropilenovoi-lenty-i-zazhimov/tender-4126765/#btid=2&amp;sqh=620cc1e247a355778ff86319f2e9ce7bb9a138a3&amp;tsid=4126765004" target="_blank">
+           Запрос предложений № 4126765
+           <div class="search-results-title-desc">
+            Поставка полипропиленовой ленты и зажимов.
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/ooo-avtotor-kholding/44927/" target="_blank">
+           ООО "АВТОТОР Холдинг"
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:31
+         </td>
+         <td class="nowrap">
+          15.08.2025 18:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126765004" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <small style="color: #AAA;">
+           Экспертиза промышленной безопасности
+          </small>
+          <br/>
+          <a class="search-results-title visited" href="/market/ekspertiza-promyshlennoi-bezopasnosti-epb-dlia-proekta-likvidatsii/tender-4126750/#btid=2&amp;sqh=620cc1e247a355778ff86319f2e9ce7bb9a138a3&amp;tsid=4126750004" target="_blank">
+           Запрос предложений № 4126750
+           <div class="search-results-title-desc">
+            Экспертиза промышленной безопасности (ЭПБ) для «Проекта ликвидации площадки кучного выщелачивания с дальнейшим размещением на высвобожденной площадки четвертой очереди хвостохранилища (отвала кека) ЗИФ ЧВ» ООО «Тардан Голд»
+Экспертиза промышленной безопасности (ЭПБ) для «Проекта ликвидации площадки кучного выщелачивания с дальнейшим размещением на высвобожденной площадки четвертой очереди хвостохранилища (отвала кека) ЗИФ ЧВ» ООО «Тардан Голд»
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/ooo-tardan-gold/618450/" target="_blank">
+           ООО "ТАРДАН ГОЛД"
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:29
+         </td>
+         <td class="nowrap">
+          11.08.2025 12:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126750004" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <small style="color: #AAA;">
+           Трубы металлические
+          </small>
+          <br/>
+          <a class="search-results-title visited" href="/market/truba-besshovnaia-khk-22-6-stal-20-dlina-ne-koroche-9m-1-5tn/tender-4126761/#btid=2&amp;sqh=620cc1e247a355778ff86319f2e9ce7bb9a138a3&amp;tsid=4126761004" target="_blank">
+           Запрос цен № 4126761
+           <div class="search-results-title-desc">
+            Труба бесшовная хк 22*6, сталь 20, длина не короче 9м - 1,5тн, доставка до фактического адреса
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/ooo-kiberstal/510853/" target="_blank">
+           ООО "КИБЕРСТАЛЬ"
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:27
+         </td>
+         <td class="nowrap">
+          07.08.2025 12:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126761004" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <small style="color: #AAA;">
+           Охранные услуги
+          </small>
+          <br/>
+          <a class="search-results-title visited" href="/market/okazaniia-okhrannykh-uslug-ob-ektov-proizvodstvennogo-predpriiatiia/tender-4126746/#btid=2&amp;sqh=620cc1e247a355778ff86319f2e9ce7bb9a138a3&amp;tsid=4126746004" target="_blank">
+           Запрос предложений № 4126746
+           <div class="search-results-title-desc">
+            «Оказания охранных услуг объектов производственного предприятия Тольяттинские тепловые сети для нужд филиала «Самарский» ПАО «Т Плюс» (г. Тольятти: Офицерская, 12Б, Офицерская, 10, Ул. Вокзальная 19б, Коммунальная, 29; ул. Воскресенская, 11,  ул. Воскресенская 28, ул. Фрунзе, 31А)»
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/pao-t-plius-g-samara/69519/" target="_blank">
+           ПАО «Т Плюс» (г. Самара)
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:25
+         </td>
+         <td class="nowrap">
+          14.08.2025 13:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126746004" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <small style="color: #AAA;">
+           Торговое и банковское оборудование
+          </small>
+          <br/>
+          <a class="search-results-title visited" href="/market/zamena-fiskalnykh-nakopitelei/tender-4126758/#btid=2&amp;sqh=620cc1e247a355778ff86319f2e9ce7bb9a138a3&amp;tsid=4126758004" target="_blank">
+           Запрос предложений № 4126758
+           <div class="search-results-title-desc">
+            Замена фискальных накопителей
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/ooo-lenta/541269/" target="_blank">
+           ООО "ЛЕНТА"
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:24
+         </td>
+         <td class="nowrap">
+          08.08.2025 18:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126758004" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <small style="color: #AAA;">
+           Компьютеры и оргтехника
+          </small>
+          <br/>
+          <a class="search-results-title visited" href="/market/setevye-karty-dlia-nuzhd-ob-ektov-ao-tander-na-2025-g/tender-4126739/#btid=2&amp;sqh=620cc1e247a355778ff86319f2e9ce7bb9a138a3&amp;tsid=4126739004" target="_blank">
+           Запрос предложений № 4126739
+           <div class="search-results-title-desc">
+            Сетевые карты для нужд объектов «АО Тандер» на 2025 г.
+Сетевые карты для нужд объектов «АО Тандер» на 2025 г.
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/ao-tander/260966/" target="_blank">
+           АО "ТАНДЕР"
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:24
+         </td>
+         <td class="nowrap">
+          11.08.2025 16:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126739004" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          <small style="color: #AAA;">
+           Горно-шахтное оборудование
+          </small>
+          <br/>
+          <a class="search-results-title visited" href="/market/zch-dlia-burovykh-stankov-flexirocd65-mg-015585-mg-015606/tender-4126748/#btid=2&amp;sqh=620cc1e247a355778ff86319f2e9ce7bb9a138a3&amp;tsid=4126748004" target="_blank">
+           Запрос предложений № 4126748
+           <div class="search-results-title-desc">
+            ЗЧ ДЛЯ БУРОВЫХ СТАНКОВ FlexiROCD65 (МГ-015585; МГ-015606)
+           </div>
+          </a>
+         </td>
+         <td>
+          <a class="visited" href="/firms/ao-ik-arlan/333922/" target="_blank">
+           АО "ИК "АРЛАН"
+          </a>
+         </td>
+         <td class="nowrap">
+          04.08.2025 12:22
+         </td>
+         <td class="nowrap">
+          08.08.2025 12:00
+         </td>
+         <td class="favorite-column">
+          <span class="favorite-container favorite-click on_boarding-step-1" data-id="4126748004" data-is-guest="1" data-search-query-hash="620cc1e247a355778ff86319f2e9ce7bb9a138a3">
+           <i class="add_favorite-icon tip add_favorite-block icoS ico" data-ico="favorites-s">
+            <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Иконки/20/favorites-s">
+              <path d="M16.23 8.29l-4.047-.083a.92.92 0 0 1-.849-.614L10 3.803l-1.334 3.79a.92.92 0 0 1-.85.614L3.77 8.29l3.217 2.409a.92.92 0 0 1 .329 1.006l-1.172 3.823 3.336-2.293a.92.92 0 0 1 1.042 0l3.336 2.292-1.172-3.822a.92.92 0 0 1 .328-1.006l3.217-2.409zm1.3-.895a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L10 13.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03-4.243-3.176a.48.48 0 0 1 .278-.863l5.328-.108L9.547 2.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+              </path>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Добавить в Избранное
+             </span>
+            </span>
+           </i>
+           <i class="remove_favorite-icon tip remove_favorite-block favorite-hidden icoS ico" data-ico="favorites-fill-s">
+            <svg viewbox="-2 -2 20 20" xmlns="http://www.w3.org/2000/svg">
+             <g fill-rule="evenodd" id="Page-1">
+              <g fill-rule="nonzero" id="favorites-s">
+               <path d="M15.53 5.395a.48.48 0 0 1 .277.863l-4.242 3.176 1.542 5.03a.48.48 0 0 1-.73.535L8 11.993l-4.375 3.006c-.372.257-.866-.1-.732-.535l1.542-5.03L.192 6.258a.48.48 0 0 1 .278-.863l5.328-.108L7.547.32a.48.48 0 0 1 .906 0l1.75 4.967 5.327.108z" id="Page-1">
+               </path>
+              </g>
+             </g>
+            </svg>
+            <span class="tip-content tip-open" data-tip-action="hover" data-tip-position="bottom" data-tip-width="200">
+             <span class="tip-text">
+              Удалить из Избранного
+             </span>
+            </span>
+           </i>
+          </span>
+         </td>
+        </tr>
+       </tbody>
+      </table>
+      <div class="pagi">
+       <ul class="pagi-list">
+        <li class="pagi-item pagi-item-current">
+         1
+        </li>
+        <li class="pagi-item">
+         2
+        </li>
+        <li class="pagi-item">
+         3
+        </li>
+        <li class="pagi-item">
+         4
+        </li>
+        <li class="pagi-item">
+         5
+        </li>
+        <li class="pagi-item">
+         6
+        </li>
+        <li class="pagi-item">
+         7
+        </li>
+        <li class="pagi-item">
+         8
+        </li>
+        <li class="pagi-item">
+         9
+        </li>
+        <li class="pagi-item">
+         10
+        </li>
+        <li class="pagi-item">
+         ...
+        </li>
+        <li class="pagi-item">
+         346
+        </li>
+       </ul>
+      </div>
+      <div id="external-modal" style="display: none;">
+       <h3 class="txt-center">
+        Подтвердите переход
+       </h3>
+       <br/>
+       <p>
+        Вы переходите на партнёрский сервис «Облачная логистика».
+        <br/>
+        Если хотите узнать о сервисе - нажмите «Узнать больше». Если у вас уже есть аккаунт - нажмите «Авторизация».
+       </p>
+       <br/>
+       <br/>
+       <div class="txt-center">
+        <a class="btn btn-default mr3" href="#" id="external-link" target="_blank">
+         Авторизация
+        </a>
+        <a class="btn btn-primary" href="/logistcloud/" target="_blank">
+         Узнать больше
+        </a>
+       </div>
+      </div>
+     </div>
+     <!-- .inner -->
+    </section>
+    <!-- #content -->
+   </main>
+   <!-- .page-content -->
+   <footer class="page-footer">
+    <div class="inner">
+     <div class="container">
+      <div class="footer-details" itemscope="" itemtype="http://schema.org/LocalBusiness">
+       <div class="footer-copyright">
+        <span itemprop="name">
+         АО «Центр развития экономики»
+        </span>
+        © 2002—2025
+       </div>
+       <div class="footer-copyright">
+        <span itemprop="description">
+         <a href="https://www.b2b-center.ru/">
+          Электронная торговая площадка
+         </a>
+         B2B-Center
+        </span>
+       </div>
+       <div class="footer-phone">
+        <span itemprop="telephone">
+         +7 495 532-85-19
+        </span>
+        ,
+        <span itemprop="telephone">
+         8 800 555-85-19
+        </span>
+       </div>
+       <img itemprop="image" src="/images/v2014/b2blogotype-header-darktext.jpg" style="display: none">
+        <div class="footer-address" itemprop="address" itemscope="" itemtype="http://schema.org/PostalAddress">
+         <a class="b2b-geo" href="/company/contacts.html">
+          <span itemprop="streetAddress">
+           3-я Рыбинская улица, дом 18, строение 22
+          </span>
+          ,
+          <br/>
+          БЦ «Буревестник»,
+          <span itemprop="addressRegion">
+           Москва
+          </span>
+          ,
+          <span itemprop="addressCountry">
+           Россия
+          </span>
+          ,
+          <span itemprop="postalCode">
+           107113
+          </span>
+         </a>
+        </div>
+        <a class="btn btn-default" href="/app/contacts/">
+         <i class="icoS ico" data-ico="place-s">
+          <svg viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+           <g fill-rule="evenodd" id="Иконки/20/place-s">
+            <path d="M10 17.18l-.299-.3C9.478 16.658 5 11.285 5 8.076 5 5.239 7.239 3 10 3s5 2.239 5 5.075c0 3.209-4.552 8.582-4.701 8.806l-.299.298zm0-13.434c-2.388 0-4.254 1.94-4.254 4.329 0 2.537 3.284 6.79 4.254 7.985.97-1.194 4.254-5.523 4.254-7.985 0-2.388-1.866-4.329-4.254-4.329zm0 6.717c-1.269 0-2.239-.97-2.239-2.24 0-1.268.97-2.238 2.239-2.238s2.239.97 2.239 2.239-.97 2.239-2.239 2.239zm0-3.657c-.746 0-1.418.672-1.418 1.418a1.417 1.417 0 1 0 2.836 0c0-.746-.672-1.418-1.418-1.418z" id="Combined-Shape">
+            </path>
+           </g>
+          </svg>
+         </i>
+         <span class="btn-txt">
+          Посмотреть на карте
+         </span>
+        </a>
+        <div class="mt5">
+         <a href="/app/recommendation-technologies/" target="_blank">
+          На информационном ресурсе применяются
+          <br/>
+          рекомендательные технологии
+         </a>
+        </div>
+       </img>
+      </div>
+      <div class="footer-links">
+       <div class="clearfix">
+        <ul class="unstyled">
+         <li>
+          <a data-ga-id="ga_fd667d25f5373970876b95bf15cbf708" href="/app/company/" rel="nofollow">
+           О компании
+          </a>
+         </li>
+         <li>
+          <a data-ga-id="ga_fc76aa5a644d1fc5f86637472ba77623" href="/app/news/">
+           Новости
+          </a>
+         </li>
+         <li>
+          <a data-ga-id="ga_50e29c5f6b05f2e1b446f3aabc04b731" href="https://umestentorg.com/">
+           Торг уместен
+          </a>
+         </li>
+         <li>
+          <a data-ga-id="ga_79a488075dd719ea2fac0e1f4d6eb223" href="/jobs/">
+           Карьера
+          </a>
+         </li>
+         <li>
+          <a data-ga-id="ga_090a6b9519c6366c38ea4d0a7fad3dd1" href="/app/documents/" rel="nofollow">
+           Документы и реквизиты
+          </a>
+         </li>
+         <li>
+          <a data-ga-id="ga_7ab4821d5304ef493d0218e67086f202" href="/help/">
+           Инструкции и регламенты
+          </a>
+         </li>
+        </ul>
+        <ul class="unstyled">
+         <li>
+          <a data-ga-id="ga_bbe29aea104487517cec084c4b3eede6" href="/app/marketplaces/" rel="nofollow">
+           Торговые площадки
+          </a>
+         </li>
+         <li>
+          <a data-ga-id="ga_00bf98f96cf7d8ec67ef6fdb6b6d2411" href="/category/">
+           Тендеры по категориям
+          </a>
+         </li>
+         <li>
+          <a data-ga-id="ga_768e61befc0fcc03d8d1d3ed6bc2b4d5" href="/app/it/" rel="nofollow">
+           Деятельность в IT
+          </a>
+         </li>
+         <li>
+          <a data-ga-id="ga_a02b73a0be9124cf33ee377c6b244528" href="/app/personal-policy/" rel="nofollow">
+           Политика обработки персональных данных
+          </a>
+         </li>
+         <li>
+          <a data-ga-id="ga_afc3bb9c3aeb160cdf9adfea3be743e2" href="/app/altis/" rel="nofollow">
+           Altis. Автоматизация закупок
+          </a>
+         </li>
+        </ul>
+       </div>
+      </div>
+      <div class="footer-socials">
+       <div class="social_networks social_networks--inline">
+        <!--noindex-->
+        <a class="pull-right btn btn-default" href="https://t.me/B2BCenter_Support_Bot" target="_blank">
+         <span class="btn-txt">
+          <i class="telegram-icon-black icoS ico" data-ico="social-telegram-colored-s">
+           <svg viewbox="0 0 21 21" xmlns="http://www.w3.org/2000/svg">
+            <g fill="#1c9ad7" fill-rule="evenodd" id="Artboard">
+             <g fill-rule="nonzero" id="social-telegram" transform="translate(2 4)">
+              <path d="M6.06 12.485c-.47 0-.39-.178-.553-.627L4.12 7.298 14.788.97" id="Shape" opacity=".4">
+              </path>
+              <path d="M6.06 12.485c.364 0 .525-.166.728-.364l1.94-1.886-2.42-1.458" id="Shape" opacity=".7">
+              </path>
+              <path d="M6.308 8.777l5.862 4.33c.669.37 1.151.179 1.318-.62l2.386-11.244c.244-.98-.373-1.424-1.013-1.133L.85 5.512c-.956.384-.95.917-.174 1.155L4.27 7.79l8.324-5.251c.393-.239.754-.11.458.152" id="Shape">
+              </path>
+             </g>
+            </g>
+           </svg>
+          </i>
+          <span class="btn-txt">
+           Поддержка в Telegram
+          </span>
+         </span>
+        </a>
+        <!--/noindex-->
+       </div>
+      </div>
+     </div>
+     <!-- .container -->
+    </div>
+    <!-- .inner -->
+   </footer>
+   <!-- .page-footer -->
+  </div>
+  <!-- #page -->
+  <!--LiveInternet counter-->
+  <script type="text/javascript">
+   $(function () {
+	typeof TrackingCode !== 'undefined' && TrackingCode.initLiveInternet();
+});
+  </script>
+  <!--/LiveInternet-->
+  <script charset="utf-8" src="/js/lib/stacktrace/stacktrace.js?v=9f0746432f3256d98e83da4d76c616c9" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/js/lib/plupload/js/plupload.full.min.js?v=9f0746432f3256d98e83da4d76c616c9" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/components/Framework/Base/hint.js?v=a05bf28cdf0bed000e8ae444d5155d15" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/js/lib/plugins/jquery.toastmessage/javascript/jquery.toastmessage.js?v=e6a753fbd501d487445361357bfbff3b" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/js/lib/plugins/jquery.qtip/jquery.qtip-3.0.3/jquery.qtip.js?v=d5b2dece85688585fe48f74b8a8a813e" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/plugins/browserModal.js?v=8e75b5e5268990bdef6232c3a97f0af0" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/plugins/simple_tips.js?v=a2acddb2cd44fd27188d06f6e9382fc3" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/plugins/pagination.js?v=915b91e2c00c89c567720ded41fbf47f" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/js/lib/plugins/flatpickr/flatpickr.js?v=5b11393443c2effd1a22f1027c2f40bf" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/js/lib/plugins/flatpickr/l10n/ru.js?v=5b11393443c2effd1a22f1027c2f40bf" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/plugins/jquery.slideDown.js?v=f02b5b0f6b8e26b4b84dd63400f9412e" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/plugins/jquery.admin_header_menu_widget/jquery.admin_header_menu_widget.js?v=823cebd9662e446d1447b93f5826fabd" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/plugins/jquery.operatorsfirmtooltip/jquery.operatorsfirmtooltip.js?v=b52352562829650f238b452aaf126fa2" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/js/lib/plugins/jquery.fancybox2/jquery.fancybox.js?v=9f0746432f3256d98e83da4d76c616c9" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/js/lib/plugins/jquery.fancybox2/localization/ru.js?v=9f0746432f3256d98e83da4d76c616c9" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/js/lib/plugins/jquery.fancybox2/helpers/jquery.fancybox-media.js?v=9f0746432f3256d98e83da4d76c616c9" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/plugins/jquery.firm_protocols_settings_popup.js?v=d61a106e9875339df8324817e84b8520" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/plugins/jquery.userlinkmenu/jquery.userlinkmenu.js?v=544890035d043295096bb89299a96de9" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/plugins/zgr_dishonest_firm_tooltip.js?v=42da144361f92818e643b0e81493f480" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/plugins/jquery.formatNumber.js?v=339652cdbe7f49d6bd2836aa6dbc2c00" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/js/lib/plugins/jquery.abovecontentblock/jquery.abovecontentblock.js?v=e6a753fbd501d487445361357bfbff3b" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/plugins/jquery.simpleinfoslider.js?v=72ea17f70dba227e5fa2a27e40053054" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/plugins/jquery.tooltip/jquery.tooltip.js?v=6c74ac857cb79c4a3224576374bf766b" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/bundles/common.build.js?v=dcd5b58929577720822c0aedbd3ad0a5" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/bundles/b2bcenter___common_plugins.build.js?v=dcd5b58929577720822c0aedbd3ad0a5" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/bundles/b2bcenter___js_api.build.js?v=dcd5b58929577720822c0aedbd3ad0a5" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/bundles/b2bcenter___uikit.build.js?v=dcd5b58929577720822c0aedbd3ad0a5" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/bundles/b2bcenter___polls.build.js?v=dcd5b58929577720822c0aedbd3ad0a5" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/bundles/b2bcenter___infoModal.build.js?v=dcd5b58929577720822c0aedbd3ad0a5" type="text/javascript">
+  </script>
+  <script charset="utf-8" defer="" src="/builds/js/min/vue/uikit/vendors.js?v=95bfe1aa822213b17c8d93c0634dcf4a" type="text/javascript">
+  </script>
+  <script charset="utf-8" defer="" src="/builds/js/min/vue/uikit/apps/PageHeaderServices/index.js?v=95bfe1aa822213b17c8d93c0634dcf4a" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/components/Framework/Base/UiKit.init.es6.js?v=a05bf28cdf0bed000e8ae444d5155d15" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/components/Market/NewSearch/Controller.js?v=5bb09a455c761ad3f66074320cfe30d3" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/components/UIKit/Form/Control/DateTimePicker/Input.es6.js?v=b416617fe7127804947c8a4cbbd21baf" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/components/Favorites/Widget.js?v=fab57e9969262ee46817c19136ce17ee" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/components/Market/NewSearch/Form/Decorator/Search.js?v=bd9d4d8ea753270a2484f6cf887d8864" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/components/LightSubscribe/SearchTemplate/SaveSearchTemplateModalController.js?v=5bb09a455c761ad3f66074320cfe30d3" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/components/UIKit/Form/Control/Price/Decorator/BaseInput.js?v=9810beeedc345da85f7236b6e2242fce" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/components/B2BCenter/Widget/ServiceAjaxWidget.es6.js?v=2b480b12a6ea155546ce9183ff31ccc5" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/components/Framework/Base/BrowserNotice.es6.js?v=2b480b12a6ea155546ce9183ff31ccc5" type="text/javascript">
+  </script>
+  <script charset="utf-8" defer="" src="/builds/js/min/components/Framework/Base/cookie_message.es6.js?v=a05bf28cdf0bed000e8ae444d5155d15" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/components/B2BCenter/Common/Widget/TrackingCode.es6.js?v=f409493359445ee8e4e1c7c33908efd1" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/components/Market/NewSearch/Helper/B2btrackid.js?v=2e1b24fa21d18b42fa62f8687ea1a2e7" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/components/B2BCenter/Service/Provider/UserNotification/UserNotificationWidget.js?v=fceb3e36d334ebb881c298e0312111ce" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/components/Feedback/Form/new_support.es6.js?v=b3efea34b674326ad38e9be4125b41e0" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/pages/b2bcenter/ga_menu.js?v=92776e92251c835190655475bd61c59b" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/builds/js/min/b2bcenter/search/market/metrics.js?v=df7835d1c2e8bd3381a30d489fab5874" type="text/javascript">
+  </script>
+  <script charset="utf-8" src="/js/fingerprint2.min.js?v=81d701b6576fdb0b7c88b632af99f3fe" type="text/javascript">
+  </script>
+  <script type="text/javascript">
+   try {
+var ub = document.getElementById('ub'); if (typeof(ub) !== 'undefined' && ub !== null) ub.style.display = 'block';
+} catch (error) {
+ Sentry.captureException(error);
+}
+
+try {
+
+			function changeVisibility(id) {
+				var chk = document.getElementById(id).checked;
+				if (chk) {
+					document.getElementById("tx_"+id).disabled = false;
+				} else {
+					document.getElementById("tx_"+id).disabled = true;
+				}
+				show_hide("dh_"+id, (chk == true));
+			}
+			
+			function changeGroupVisibility(id) {
+				var chk = document.getElementById(id).checked;
+				if (chk == true) {
+					$(".sub_"+id).css("display","inline");
+				} else {
+					$(".sub_"+id).css("display","none");
+					$(".sub_"+id+" input").prop("checked", false);
+				}
+			}
+			
+} catch (error) {
+ Sentry.captureException(error);
+}
+  </script>
+  <script type="text/javascript">
+   jQuery(function($) {
+try {
+
+			$('span.apseudo', $('.expandable-text.short')).click(function(e){ e.stopPropagation(); return false; });
+			$('span.apseudo', $('.expandable-text.full')).click(function(e){ e.stopPropagation(); return false; });
+		
+} catch (error) {
+ Sentry.captureException(error);
+}
+
+try {
+
+$(".b2bhelps").click(function(){return false;}).each(function() {
+	$(this).qtip({
+		content: $(this).attr("data-val"),
+		style: { tip: true, classes: "ui-tooltip-floathint" },
+		position: { at: "bottom center", my: "top center" }
+	});
+});
+
+} catch (error) {
+ Sentry.captureException(error);
+}
+
+try {
+	$('#main_subm').click(function(){$('#main_subm').get(0).form.submit();});
+	$('#main_search_sample').click(function(){$('#main_search_str').val($('#main_search_sample span').text());$('#main_subm').click();});
+} catch (error) {
+ Sentry.captureException(error);
+}
+
+});
+  </script>
+ </body>
+</html>
